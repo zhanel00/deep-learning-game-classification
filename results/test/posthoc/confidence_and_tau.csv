@@ -1,0 +1,5 @@
+class,split,n,right,wrong,mean conf right,mean conf wrong,wrong rejected at tau,right rejected at tau
+PBZ,test,45,15,30,0.764,0.6,23,6
+PBZ,dev,10,6,4,0.746,0.508,4,3
+HSR,test,30,15,15,0.737,0.517,14,7
+HSR,dev,15,5,10,0.69,0.719,6,2

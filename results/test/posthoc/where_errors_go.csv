@@ -1,0 +1,27 @@
+class,split,n_photos,predicted as,share
+PBZ,test,45,PBZ,0.4
+PBZ,test,45,Onimusha,0.319
+PBZ,test,45,HSR,0.178
+PBZ,test,45,BG3,0.044
+PBZ,test,45,Skyrim,0.03
+PBZ,test,45,Metaphor,0.022
+PBZ,test,45,Genshin,0.007
+PBZ,dev,10,PBZ,0.733
+PBZ,dev,10,Onimusha,0.167
+PBZ,dev,10,Pathfinder,0.033
+PBZ,dev,10,HSR,0.033
+PBZ,dev,10,Metaphor,0.033
+HSR,test,30,HSR,0.444
+HSR,test,30,Genshin,0.289
+HSR,test,30,Metaphor,0.067
+HSR,test,30,Onimusha,0.056
+HSR,test,30,BG3,0.044
+HSR,test,30,PBZ,0.033
+HSR,test,30,P5R,0.033
+HSR,test,30,Pathfinder,0.022
+HSR,test,30,P3R,0.011
+HSR,dev,15,Genshin,0.467
+HSR,dev,15,HSR,0.356
+HSR,dev,15,BG3,0.067
+HSR,dev,15,Onimusha,0.067
+HSR,dev,15,Pathfinder,0.044
