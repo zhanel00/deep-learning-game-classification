@@ -1,0 +1,32 @@
+{
+ "classes": [
+  "baldurs_gate_3",
+  "genshin_impact",
+  "honkai_star_rail",
+  "metaphor_refantazio",
+  "oblivion",
+  "onimusha_wots",
+  "pathfinder_wotr",
+  "persona3_reload",
+  "persona5_royal",
+  "phantom_blade_zero",
+  "skyrim"
+ ],
+ "display_names": {
+  "baldurs_gate_3": "Baldur's Gate 3",
+  "genshin_impact": "Genshin Impact",
+  "honkai_star_rail": "Honkai: Star Rail",
+  "metaphor_refantazio": "Metaphor: ReFantazio",
+  "oblivion": "The Elder Scrolls IV: Oblivion",
+  "onimusha_wots": "Onimusha: Way of the Sword",
+  "pathfinder_wotr": "Pathfinder: Wrath of the Righteous",
+  "persona3_reload": "Persona 3 Reload",
+  "persona5_royal": "Persona 5 Royal",
+  "phantom_blade_zero": "Phantom Blade Zero",
+  "skyrim": "The Elder Scrolls V: Skyrim"
+ },
+ "temperature": 1.268,
+ "tau": 0.764,
+ "source_run": "nb_20261219_1929_v3_convnext_tiny_lr0.0001_s0",
+ "img_size": 224
+}

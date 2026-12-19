@@ -1,0 +1,54 @@
+# Only code, configs, docs and small result tables belong in git.
+# Data, models and phone originals live OUTSIDE repo\ (C:\dssc\data, runs, outputs, private).
+# The only phone photos in git are the redacted, frozen copies in phone_set/ (see phone_set/README.md).
+# These rules are a second line of defence in case such files are copied in here by mistake.
+
+# phone photos and images in general (the repo has no images except the explicit allow-list below)
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.HEIC
+*.webp
+*.gif
+*.mov
+*.MOV
+*.mp4
+!results/*.png
+!results/*/*.png
+!docs/img/*.png
+# the frozen phone set (redacted, no EXIF) - see phone_set/README.md
+!phone_set/images/**/*.jpg
+
+# data and model files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.npy
+*.zip
+data/
+runs/
+outputs/
+private/
+phone_originals/
+phone_redacted*/
+tb/
+trackio/
+
+# files with real names / nicknames
+private_names.txt
+
+# notebooks: commit only with outputs cleared (outputs show redacted phone photos)
+.ipynb_checkpoints/
+
+# Python / tools
+__pycache__/
+*.pyc
+.venv/
+PAUSE
+*.log
+driver_stdout.txt
+*.egg-info/

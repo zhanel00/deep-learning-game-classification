@@ -1,0 +1,500 @@
+file,class,ood_game,split,photographer,device,scene_id,scene_tracker,light,angle,shot,content_type,notes
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3814.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s01,bg3_B_s01,dark,straight,full,gameplay,
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3815.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s01,bg3_B_s01,lamp,oblique,full,gameplay,side angle
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3816.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s01,bg3_B_s01,lamp,straight,close,gameplay,
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3817.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s01,bg3_B_s01,lamp,straight,glare,gameplay,
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3818.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s01,bg3_B_s01,lamp,straight,full,gameplay,
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3866.jpg,baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s06,bg3_B_s01,day,straight,full,gameplay,
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3867.jpg,baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s06,bg3_B_s01,day,oblique,full,gameplay,side angle
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3868.jpg,baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s06,bg3_B_s01,day,straight,close,gameplay,
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3869.jpg,baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s06,bg3_B_s01,day,straight,glare,gameplay,
+friend/baldurs_gate_3/1_exploration (исследование)/IMG_3870.jpg,baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s06,bg3_B_s01,dark,straight,full,gameplay,
+friend/baldurs_gate_3/2_combat (бой)/IMG_3821.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s02,bg3_B_s02,lamp,straight,full,gameplay,
+friend/baldurs_gate_3/2_combat (бой)/IMG_3822.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s02,bg3_B_s02,lamp,oblique,full,gameplay,side angle
+friend/baldurs_gate_3/2_combat (бой)/IMG_3823.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s02,bg3_B_s02,lamp,straight,glare,gameplay,
+friend/baldurs_gate_3/2_combat (бой)/IMG_3824.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s02,bg3_B_s02,dark,straight,full,gameplay,
+friend/baldurs_gate_3/2_combat (бой)/IMG_3825.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s02,bg3_B_s02,lamp,straight,close,gameplay,
+friend/baldurs_gate_3/3_dialogue (диалог)/IMG_3831.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s03,bg3_B_s03,dark,straight,full,dialogue,
+friend/baldurs_gate_3/3_dialogue (диалог)/IMG_3832.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s03,bg3_B_s03,lamp,straight,glare,dialogue,
+friend/baldurs_gate_3/3_dialogue (диалог)/IMG_3833.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s03,bg3_B_s03,lamp,straight,full,dialogue,
+friend/baldurs_gate_3/3_dialogue (диалог)/IMG_3834.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s03,bg3_B_s03,lamp,oblique,full,dialogue,side angle
+friend/baldurs_gate_3/3_dialogue (диалог)/IMG_3835.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s03,bg3_B_s03,lamp,straight,close,dialogue,
+friend/baldurs_gate_3/4_cutscene (катсцена)/IMG_3843.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s04,bg3_B_s04,lamp,straight,glare,cutscene,
+friend/baldurs_gate_3/4_cutscene (катсцена)/IMG_3844.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s04,bg3_B_s04,lamp,straight,full,cutscene,
+friend/baldurs_gate_3/4_cutscene (катсцена)/IMG_3845.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s04,bg3_B_s04,lamp,oblique,full,cutscene,side angle
+friend/baldurs_gate_3/4_cutscene (катсцена)/IMG_3846.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s04,bg3_B_s04,lamp,straight,close,cutscene,
+friend/baldurs_gate_3/4_cutscene (катсцена)/IMG_3847.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s04,bg3_B_s04,lamp,straight,glare,cutscene,
+friend/baldurs_gate_3/4_cutscene (катсцена)/IMG_3848.jpg,baldurs_gate_3,,test,B,pc_monitor,bg3_B_s04,bg3_B_s04,dark,straight,full,cutscene,
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3849.jpg",baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s05,bg3_B_s05,lamp,straight,glare,menu,
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3850.jpg",baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s05,bg3_B_s05,lamp,straight,full,menu,
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3851.jpg",baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s05,bg3_B_s05,lamp,oblique,full,menu,side angle
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3852.jpg",baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s05,bg3_B_s05,lamp,straight,close,menu,
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3853.jpg",baldurs_gate_3,,dev,B,pc_monitor,bg3_B_s05,bg3_B_s05,dark,straight,full,menu,
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3871.jpg",baldurs_gate_3,,test,B,pc_monitor,bg3_B_s07,bg3_B_s05,dark,straight,full,menu,
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3873.jpg",baldurs_gate_3,,test,B,pc_monitor,bg3_B_s07,bg3_B_s05,day,straight,full,menu,slight glare
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3874.jpg",baldurs_gate_3,,test,B,pc_monitor,bg3_B_s07,bg3_B_s05,day,oblique,full,menu,side angle
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3875.jpg",baldurs_gate_3,,test,B,pc_monitor,bg3_B_s07,bg3_B_s05,day,straight,full,menu,
+"friend/baldurs_gate_3/5_menu_map (меню, карта)/IMG_3876.jpg",baldurs_gate_3,,test,B,pc_monitor,bg3_B_s07,bg3_B_s05,lamp,straight,glare,menu,
+friend/metaphor_refantazio/1_exploration (исследование)/IMG_3928.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s04,metaphor_B_s01,dark,straight,full,gameplay,
+friend/metaphor_refantazio/1_exploration (исследование)/IMG_3929.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s04,metaphor_B_s01,dark,straight,close,gameplay,
+friend/metaphor_refantazio/1_exploration (исследование)/IMG_3930.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s04,metaphor_B_s01,dark,oblique,full,gameplay,side angle
+friend/metaphor_refantazio/1_exploration (исследование)/IMG_3931.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s04,metaphor_B_s01,lamp,straight,glare,gameplay,
+friend/metaphor_refantazio/1_exploration (исследование)/IMG_3932.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s04,metaphor_B_s01,dark,straight,full,gameplay,
+friend/metaphor_refantazio/2_combat (бой)/IMG_3882.jpg,metaphor_refantazio,,dev,B,steamdeck,meta_B_s01,metaphor_B_s02,dark,straight,full,gameplay,
+friend/metaphor_refantazio/2_combat (бой)/IMG_3883.jpg,metaphor_refantazio,,dev,B,steamdeck,meta_B_s01,metaphor_B_s02,lamp,straight,full,gameplay,
+friend/metaphor_refantazio/2_combat (бой)/IMG_3884.jpg,metaphor_refantazio,,dev,B,steamdeck,meta_B_s01,metaphor_B_s02,lamp,straight,close,gameplay,
+friend/metaphor_refantazio/2_combat (бой)/IMG_3885.jpg,metaphor_refantazio,,dev,B,steamdeck,meta_B_s01,metaphor_B_s02,lamp,oblique,full,gameplay,side angle
+friend/metaphor_refantazio/2_combat (бой)/IMG_3886.jpg,metaphor_refantazio,,dev,B,steamdeck,meta_B_s01,metaphor_B_s02,lamp,straight,glare,gameplay,
+friend/metaphor_refantazio/3_dialogue (диалог)/IMG_3895.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s02,metaphor_B_s03,dark,straight,full,dialogue,
+friend/metaphor_refantazio/3_dialogue (диалог)/IMG_3896.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s02,metaphor_B_s03,day,oblique,full,dialogue,side angle
+friend/metaphor_refantazio/3_dialogue (диалог)/IMG_3897.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s02,metaphor_B_s03,day,straight,full,dialogue,
+friend/metaphor_refantazio/3_dialogue (диалог)/IMG_3898.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s02,metaphor_B_s03,day,straight,close,dialogue,
+friend/metaphor_refantazio/3_dialogue (диалог)/IMG_3899.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s02,metaphor_B_s03,lamp,straight,glare,dialogue,
+friend/metaphor_refantazio/4_cutscene (катсцена)/IMG_3900.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s03,metaphor_B_s04,day,straight,full,cutscene,
+friend/metaphor_refantazio/4_cutscene (катсцена)/IMG_3901.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s03,metaphor_B_s04,day,straight,close,cutscene,
+friend/metaphor_refantazio/4_cutscene (катсцена)/IMG_3902.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s03,metaphor_B_s04,day,oblique,full,cutscene,side angle
+friend/metaphor_refantazio/4_cutscene (катсцена)/IMG_3903.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s03,metaphor_B_s04,lamp,straight,glare,cutscene,
+friend/metaphor_refantazio/4_cutscene (катсцена)/IMG_3904.jpg,metaphor_refantazio,,test,B,steamdeck,meta_B_s03,metaphor_B_s04,dark,straight,full,cutscene,
+"friend/metaphor_refantazio/5_menu_map (меню, карта)/IMG_3933.jpg",metaphor_refantazio,,dev,B,steamdeck,meta_B_s05,metaphor_B_s05,dark,straight,full,menu,
+"friend/metaphor_refantazio/5_menu_map (меню, карта)/IMG_3934.jpg",metaphor_refantazio,,dev,B,steamdeck,meta_B_s05,metaphor_B_s05,lamp,straight,glare,menu,
+"friend/metaphor_refantazio/5_menu_map (меню, карта)/IMG_3935.jpg",metaphor_refantazio,,dev,B,steamdeck,meta_B_s05,metaphor_B_s05,dark,straight,full,menu,
+"friend/metaphor_refantazio/5_menu_map (меню, карта)/IMG_3936.jpg",metaphor_refantazio,,dev,B,steamdeck,meta_B_s05,metaphor_B_s05,dark,straight,close,menu,
+"friend/metaphor_refantazio/5_menu_map (меню, карта)/IMG_3937.jpg",metaphor_refantazio,,dev,B,steamdeck,meta_B_s05,metaphor_B_s05,dark,oblique,full,menu,side angle
+friend/oblivion/1_exploration (исследование)/IMG_3729.jpg,oblivion,,dev,B,pc_monitor,obl_B_s02,oblivion_B_s01,lamp,straight,glare,gameplay,
+friend/oblivion/1_exploration (исследование)/IMG_3730.jpg,oblivion,,dev,B,pc_monitor,obl_B_s02,oblivion_B_s01,lamp,straight,close,gameplay,
+friend/oblivion/1_exploration (исследование)/IMG_3731.jpg,oblivion,,dev,B,pc_monitor,obl_B_s02,oblivion_B_s01,day,oblique,full,gameplay,side angle
+friend/oblivion/1_exploration (исследование)/IMG_3732.jpg,oblivion,,dev,B,pc_monitor,obl_B_s02,oblivion_B_s01,day,straight,full,gameplay,
+friend/oblivion/1_exploration (исследование)/IMG_3742.jpg,oblivion,,test,B,pc_monitor,obl_B_s05,oblivion_B_s01,day,straight,full,gameplay,
+friend/oblivion/2_combat (бой)/IMG_3733.jpg,oblivion,,test,B,pc_monitor,obl_B_s03,oblivion_B_s02,day,straight,full,gameplay,slight glare
+friend/oblivion/2_combat (бой)/IMG_3734.jpg,oblivion,,test,B,pc_monitor,obl_B_s03,oblivion_B_s02,day,oblique,full,gameplay,side angle;blurring
+friend/oblivion/2_combat (бой)/IMG_3735.jpg,oblivion,,test,B,pc_monitor,obl_B_s03,oblivion_B_s02,day,straight,close,gameplay,
+friend/oblivion/2_combat (бой)/IMG_3755.jpg,oblivion,,test,B,pc_monitor,obl_B_s07,oblivion_B_s02,dark,straight,full,gameplay,
+friend/oblivion/2_combat (бой)/IMG_3756.jpg,oblivion,,test,B,pc_monitor,obl_B_s07,oblivion_B_s02,dark,straight,full,gameplay,
+friend/oblivion/3_dialogue (диалог)/IMG_3724.jpg,oblivion,,test,B,pc_monitor,obl_B_s01,oblivion_B_s03,lamp,straight,glare,dialogue,
+friend/oblivion/3_dialogue (диалог)/IMG_3725.jpg,oblivion,,test,B,pc_monitor,obl_B_s01,oblivion_B_s03,day,straight,full,dialogue,
+friend/oblivion/3_dialogue (диалог)/IMG_3726.jpg,oblivion,,test,B,pc_monitor,obl_B_s01,oblivion_B_s03,day,oblique,full,dialogue,side angle
+friend/oblivion/3_dialogue (диалог)/IMG_3727.jpg,oblivion,,test,B,pc_monitor,obl_B_s01,oblivion_B_s03,day,straight,close,dialogue,
+friend/oblivion/3_dialogue (диалог)/IMG_3728.jpg,oblivion,,test,B,pc_monitor,obl_B_s01,oblivion_B_s03,lamp,straight,glare,dialogue,
+friend/oblivion/3_dialogue (диалог)/IMG_3758.jpg,oblivion,,test,B,pc_monitor,obl_B_s08,oblivion_B_s04,dark,straight,full,dialogue,
+friend/oblivion/4_cutscene (катсцена)/IMG_3747.jpg,oblivion,,dev,B,pc_monitor,obl_B_s06,oblivion_B_s05,dark,straight,full,cutscene,
+friend/oblivion/4_cutscene (катсцена)/IMG_3748.jpg,oblivion,,dev,B,pc_monitor,obl_B_s06,oblivion_B_s05,dark,oblique,full,cutscene,side angle
+friend/oblivion/4_cutscene (катсцена)/IMG_3749.jpg,oblivion,,dev,B,pc_monitor,obl_B_s06,oblivion_B_s05,dark,straight,close,cutscene,
+friend/oblivion/4_cutscene (катсцена)/IMG_3750.jpg,oblivion,,dev,B,pc_monitor,obl_B_s06,oblivion_B_s05,lamp,straight,glare,cutscene,
+friend/oblivion/4_cutscene (катсцена)/IMG_3751.jpg,oblivion,,dev,B,pc_monitor,obl_B_s06,oblivion_B_s05,dark,straight,full,cutscene,
+"friend/oblivion/5_menu_map (меню, карта)/IMG_3736.jpg",oblivion,,test,B,pc_monitor,obl_B_s04,oblivion_B_s06,dark,straight,full,menu,
+"friend/oblivion/5_menu_map (меню, карта)/IMG_3737.jpg",oblivion,,test,B,pc_monitor,obl_B_s04,oblivion_B_s06,dark,oblique,full,menu,side angle
+"friend/oblivion/5_menu_map (меню, карта)/IMG_3738.jpg",oblivion,,test,B,pc_monitor,obl_B_s04,oblivion_B_s06,dark,straight,close,menu,
+"friend/oblivion/5_menu_map (меню, карта)/IMG_3739.jpg",oblivion,,test,B,pc_monitor,obl_B_s04,oblivion_B_s06,dark,straight,close,menu,
+"friend/oblivion/5_menu_map (меню, карта)/IMG_3740.jpg",oblivion,,test,B,pc_monitor,obl_B_s04,oblivion_B_s06,lamp,straight,glare,menu,
+"friend/oblivion/5_menu_map (меню, карта)/IMG_3741.jpg",oblivion,,test,B,pc_monitor,obl_B_s04,oblivion_B_s06,dark,straight,full,menu,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3639.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s01,aco_B_s01,lamp,straight,glare,cutscene,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3640.jpg,ood,Assassin_s creed odyssey,dev,B,pc_monitor,aco_B_s02,aco_B_s01,lamp,straight,glare,cutscene,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3641.jpg,ood,Assassin_s creed odyssey,dev,B,pc_monitor,aco_B_s02,aco_B_s02,lamp,straight,glare,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3642.jpg,ood,Assassin_s creed odyssey,dev,B,pc_monitor,aco_B_s02,aco_B_s02,lamp,straight,glare,gameplay,close shot;slight oblique
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3643.jpg,ood,Assassin_s creed odyssey,dev,B,pc_monitor,aco_B_s03,aco_B_s03,lamp,straight,glare,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3644.jpg,ood,Assassin_s creed odyssey,dev,B,pc_monitor,aco_B_s03,aco_B_s03,lamp,straight,glare,gameplay,close shot;slight oblique
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3645.jpg,ood,Assassin_s creed odyssey,dev,B,pc_monitor,aco_B_s03,aco_B_s03,lamp,oblique,glare,gameplay,higher angle
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3646.jpg,ood,Assassin_s creed odyssey,dev,B,pc_monitor,aco_B_s03,aco_B_s04,lamp,oblique,glare,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3647.jpg,ood,Assassin_s creed odyssey,dev,B,pc_monitor,aco_B_s03,aco_B_s04,lamp,straight,close,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3648.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s04,aco_B_s05,dark,oblique,full,gameplay,lower angle
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3649.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s06,dark,oblique,full,cutscene,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3650.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s06,dark,straight,full,cutscene,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3651.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s07,lamp,oblique,glare,menu,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3652.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s08,lamp,oblique,full,menu,desktop on the background
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3653.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s08,lamp,oblique,full,menu,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3654.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,full,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3655.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,full,gameplay,slightly cut shot
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3656.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,full,gameplay,slightly cut shot
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3657.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,full,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3658.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,close,gameplay,glare
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3659.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,straight,full,gameplay,slightly cut shot
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3660.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,straight,close,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3661.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,straight,full,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3662.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,close,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3663.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,glare,gameplay,desktop on the background
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3664.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,full,gameplay,desktop on the background
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3665.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,full,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3666.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,close,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3667.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,oblique,close,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3668.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,straight,glare,gameplay,desktop on the background
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3669.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s05,aco_B_s09,lamp,straight,glare,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3671.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s06,aco_B_s10,lamp,oblique,full,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3672.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s07,aco_B_s11,lamp,oblique,glare,gameplay,
+friend/ood_other_games/Assassin_s creed odyssey/IMG_3673.jpg,ood,Assassin_s creed odyssey,test,B,pc_monitor,aco_B_s07,aco_B_s11,lamp,oblique,glare,gameplay,
+friend/pathfinder_wotr/1_exploration (исследование)/IMG_3689.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s03,p_wotr_B_s01,lamp,oblique,glare,gameplay,side angle
+friend/pathfinder_wotr/1_exploration (исследование)/IMG_3710.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s09,p_wotr_B_s02,lamp,straight,glare,gameplay,slight oblique
+friend/pathfinder_wotr/1_exploration (исследование)/IMG_3711.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s09,p_wotr_B_s03,dark,straight,full,gameplay,
+friend/pathfinder_wotr/1_exploration (исследование)/IMG_3759.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s12,p_wotr_B_s04,lamp,straight,glare,gameplay,
+friend/pathfinder_wotr/1_exploration (исследование)/IMG_3760.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s12,p_wotr_B_s04,lamp,oblique,glare,gameplay,side angle
+friend/pathfinder_wotr/1_exploration (исследование)/IMG_3761.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s12,p_wotr_B_s04,lamp,straight,close,gameplay,slight glare
+friend/pathfinder_wotr/1_exploration (исследование)/IMG_3762.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s12,p_wotr_B_s04,dark,straight,full,gameplay,
+friend/pathfinder_wotr/1_exploration (исследование)/IMG_3763.jpg,pathfinder_wotr,,dev,B,pc_monitor,pf_B_s13,p_wotr_B_s04,lamp,straight,full,gameplay,
+friend/pathfinder_wotr/2_combat (бой)/IMG_3680.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s02,p_wotr_B_s05,lamp,straight,glare,gameplay,
+friend/pathfinder_wotr/2_combat (бой)/IMG_3699.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s05,p_wotr_B_s06,lamp,straight,glare,gameplay,
+friend/pathfinder_wotr/2_combat (бой)/IMG_3712.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s10,p_wotr_B_s07,dark,straight,full,gameplay,
+friend/pathfinder_wotr/2_combat (бой)/IMG_3764.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s14,p_wotr_B_s08,lamp,straight,full,gameplay,
+friend/pathfinder_wotr/2_combat (бой)/IMG_3765.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s14,p_wotr_B_s08,lamp,oblique,full,gameplay,side angle
+friend/pathfinder_wotr/2_combat (бой)/IMG_3766.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s14,p_wotr_B_s08,lamp,straight,close,gameplay,
+friend/pathfinder_wotr/2_combat (бой)/IMG_3767.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s14,p_wotr_B_s08,lamp,straight,glare,gameplay,
+friend/pathfinder_wotr/2_combat (бой)/IMG_3768.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s14,p_wotr_B_s08,dark,straight,full,gameplay,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3700.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s06,p_wotr_B_s09,lamp,straight,glare,dialogue,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3708.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s08,p_wotr_B_s10,dark,straight,full,dialogue,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3709.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s08,p_wotr_B_s11,lamp,straight,glare,dialogue,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3713.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s11,p_wotr_B_s12,lamp,straight,glare,dialogue,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3714.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s11,p_wotr_B_s12,lamp,oblique,full,dialogue,side angle
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3716.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s11,p_wotr_B_s12,dark,straight,close,dialogue,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3718.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s11,p_wotr_B_s12,day,straight,full,dialogue,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3783.jpg,pathfinder_wotr,,dev,B,pc_monitor,pf_B_s17,p_wotr_B_s12,lamp,straight,full,dialogue,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3784.jpg,pathfinder_wotr,,dev,B,pc_monitor,pf_B_s17,p_wotr_B_s12,lamp,oblique,full,dialogue,side angle
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3785.jpg,pathfinder_wotr,,dev,B,pc_monitor,pf_B_s17,p_wotr_B_s12,lamp,straight,close,dialogue,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3786.jpg,pathfinder_wotr,,dev,B,pc_monitor,pf_B_s17,p_wotr_B_s12,lamp,straight,glare,dialogue,
+friend/pathfinder_wotr/3_dialogue (диалог)/IMG_3787.jpg,pathfinder_wotr,,dev,B,pc_monitor,pf_B_s17,p_wotr_B_s12,dark,straight,full,dialogue,
+friend/pathfinder_wotr/4_cutscene (катсцена)/IMG_3674.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s01,p_wotr_B_s13,lamp,straight,glare,cutscene,
+friend/pathfinder_wotr/4_cutscene (катсцена)/IMG_3690.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s04,p_wotr_B_s14,lamp,straight,glare,cutscene,
+friend/pathfinder_wotr/4_cutscene (катсцена)/IMG_3695.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s04,p_wotr_B_s15,dark,straight,full,cutscene,
+friend/pathfinder_wotr/4_cutscene (катсцена)/IMG_3771.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s15,p_wotr_B_s16,lamp,straight,full,cutscene,
+friend/pathfinder_wotr/4_cutscene (катсцена)/IMG_3772.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s15,p_wotr_B_s16,lamp,oblique,full,cutscene,side angle;slight blur
+friend/pathfinder_wotr/4_cutscene (катсцена)/IMG_3773.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s15,p_wotr_B_s16,lamp,straight,glare,cutscene,
+friend/pathfinder_wotr/4_cutscene (катсцена)/IMG_3774.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s15,p_wotr_B_s16,dark,straight,full,cutscene,
+friend/pathfinder_wotr/4_cutscene (катсцена)/IMG_3776.jpg,pathfinder_wotr,,test,B,pc_monitor,pf_B_s15,p_wotr_B_s16,dark,straight,close,cutscene,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3702.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s07,p_wotr_B_s17,lamp,straight,glare,menu,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3703.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s07,p_wotr_B_s18,dark,oblique,full,menu,side angle
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3707.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s07,p_wotr_B_s19,dark,straight,full,menu,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3777.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s16,p_wotr_B_s20,lamp,straight,full,menu,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3778.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s16,p_wotr_B_s20,lamp,straight,close,menu,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3779.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s16,p_wotr_B_s20,lamp,straight,glare,menu,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3780.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s16,p_wotr_B_s20,lamp,oblique,full,menu,side angle
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3781.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s16,p_wotr_B_s20,dark,straight,full,menu,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3877.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s18,p_wotr_B_s20,day,straight,full,menu,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3878.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s18,p_wotr_B_s20,day,straight,close,menu,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3879.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s18,p_wotr_B_s20,day,oblique,full,menu,side angle
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3880.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s18,p_wotr_B_s20,lamp,straight,glare,menu,
+"friend/pathfinder_wotr/5_menu_map (меню, карта)/IMG_3881.jpg",pathfinder_wotr,,test,B,pc_monitor,pf_B_s18,p_wotr_B_s20,dark,straight,full,menu,
+friend/persona3_reload/1_exploration (исследование)/IMG_3918.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s03,p3r_B_s01,dark,straight,full,gameplay,
+friend/persona3_reload/1_exploration (исследование)/IMG_3919.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s03,p3r_B_s01,dark,straight,close,gameplay,
+friend/persona3_reload/1_exploration (исследование)/IMG_3920.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s03,p3r_B_s01,dark,oblique,full,gameplay,side angle
+friend/persona3_reload/1_exploration (исследование)/IMG_3921.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s03,p3r_B_s01,lamp,straight,glare,gameplay,
+friend/persona3_reload/1_exploration (исследование)/IMG_3922.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s03,p3r_B_s01,dark,straight,full,gameplay,
+friend/persona3_reload/2_combat (бой)/IMG_3939.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s05,p3r_B_s02,dark,oblique,full,gameplay,side angle
+friend/persona3_reload/2_combat (бой)/IMG_3940.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s05,p3r_B_s02,dark,straight,close,gameplay,
+friend/persona3_reload/2_combat (бой)/IMG_3941.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s05,p3r_B_s02,lamp,straight,glare,gameplay,
+friend/persona3_reload/2_combat (бой)/IMG_3942.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s05,p3r_B_s02,dark,straight,full,gameplay,
+friend/persona3_reload/2_combat (бой)/IMG_3943.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s05,p3r_B_s02,dark,straight,full,gameplay,
+friend/persona3_reload/3_dialogue (диалог)/IMG_3905.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s01,p3r_B_s03,dark,straight,full,dialogue,
+friend/persona3_reload/3_dialogue (диалог)/IMG_3906.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s01,p3r_B_s03,day,straight,full,dialogue,
+friend/persona3_reload/3_dialogue (диалог)/IMG_3907.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s01,p3r_B_s03,day,oblique,full,dialogue,side angle
+friend/persona3_reload/3_dialogue (диалог)/IMG_3908.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s01,p3r_B_s03,dark,straight,close,dialogue,
+friend/persona3_reload/3_dialogue (диалог)/IMG_3909.jpg,persona3_reload,,dev,B,steamdeck,p3r_B_s01,p3r_B_s03,lamp,straight,glare,dialogue,
+friend/persona3_reload/4_cutscene (катсцена)/IMG_3911.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s02,p3r_B_s04,dark,straight,full,cutscene,
+friend/persona3_reload/4_cutscene (катсцена)/IMG_3912.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s02,p3r_B_s04,dark,oblique,full,cutscene,side angle
+friend/persona3_reload/4_cutscene (катсцена)/IMG_3913.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s02,p3r_B_s04,dark,straight,close,cutscene,
+friend/persona3_reload/4_cutscene (катсцена)/IMG_3914.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s02,p3r_B_s04,dark,straight,full,cutscene,
+friend/persona3_reload/4_cutscene (катсцена)/IMG_3915.jpg,persona3_reload,,test,B,steamdeck,p3r_B_s02,p3r_B_s04,lamp,straight,glare,cutscene,
+"friend/persona3_reload/5_menu_map (меню, карта)/IMG_3923.jpg",persona3_reload,,test,B,steamdeck,p3r_B_s04,p3r_B_s05,dark,straight,full,menu,
+"friend/persona3_reload/5_menu_map (меню, карта)/IMG_3924.jpg",persona3_reload,,test,B,steamdeck,p3r_B_s04,p3r_B_s05,lamp,straight,glare,menu,
+"friend/persona3_reload/5_menu_map (меню, карта)/IMG_3925.jpg",persona3_reload,,test,B,steamdeck,p3r_B_s04,p3r_B_s05,dark,straight,full,menu,
+"friend/persona3_reload/5_menu_map (меню, карта)/IMG_3926.jpg",persona3_reload,,test,B,steamdeck,p3r_B_s04,p3r_B_s05,dark,straight,close,menu,
+"friend/persona3_reload/5_menu_map (меню, карта)/IMG_3927.jpg",persona3_reload,,test,B,steamdeck,p3r_B_s04,p3r_B_s05,dark,oblique,close,menu,side angle
+friend/skyrim/1_exploration (исследование)/IMG_3798.jpg,skyrim,,test,B,pc_monitor,sky_B_s03,skyrim_A_s01,dark,straight,full,gameplay,
+friend/skyrim/1_exploration (исследование)/IMG_3799.jpg,skyrim,,test,B,pc_monitor,sky_B_s03,skyrim_A_s01,lamp,straight,glare,gameplay,
+friend/skyrim/1_exploration (исследование)/IMG_3800.jpg,skyrim,,test,B,pc_monitor,sky_B_s03,skyrim_A_s01,lamp,straight,close,gameplay,
+friend/skyrim/1_exploration (исследование)/IMG_3801.jpg,skyrim,,test,B,pc_monitor,sky_B_s03,skyrim_A_s01,lamp,straight,full,gameplay,
+friend/skyrim/1_exploration (исследование)/IMG_3802.jpg,skyrim,,test,B,pc_monitor,sky_B_s03,skyrim_A_s01,lamp,oblique,full,gameplay,slight oblique
+friend/skyrim/2_combat (бой)/IMG_3809.jpg,skyrim,,test,B,pc_monitor,sky_B_s05,skyrim_A_s02,lamp,straight,full,gameplay,
+friend/skyrim/2_combat (бой)/IMG_3810.jpg,skyrim,,test,B,pc_monitor,sky_B_s05,skyrim_A_s02,lamp,straight,close,gameplay,
+friend/skyrim/2_combat (бой)/IMG_3811.jpg,skyrim,,test,B,pc_monitor,sky_B_s05,skyrim_A_s02,lamp,straight,glare,gameplay,
+friend/skyrim/2_combat (бой)/IMG_3812.jpg,skyrim,,test,B,pc_monitor,sky_B_s05,skyrim_A_s02,lamp,oblique,full,gameplay,side angle
+friend/skyrim/2_combat (бой)/IMG_3813.jpg,skyrim,,test,B,pc_monitor,sky_B_s05,skyrim_A_s02,dark,straight,full,gameplay,
+friend/skyrim/3_dialogue (диалог)/IMG_3793.jpg,skyrim,,test,B,pc_monitor,sky_B_s02,skyrim_A_s03,lamp,straight,full,dialogue,
+friend/skyrim/3_dialogue (диалог)/IMG_3794.jpg,skyrim,,test,B,pc_monitor,sky_B_s02,skyrim_A_s03,lamp,straight,close,dialogue,
+friend/skyrim/3_dialogue (диалог)/IMG_3795.jpg,skyrim,,test,B,pc_monitor,sky_B_s02,skyrim_A_s03,lamp,oblique,full,dialogue,side angle
+friend/skyrim/3_dialogue (диалог)/IMG_3796.jpg,skyrim,,test,B,pc_monitor,sky_B_s02,skyrim_A_s03,lamp,straight,glare,dialogue,
+friend/skyrim/3_dialogue (диалог)/IMG_3797.jpg,skyrim,,test,B,pc_monitor,sky_B_s02,skyrim_A_s03,dark,straight,full,dialogue,
+friend/skyrim/3_dialogue (диалог)/IMG_3854.jpg,skyrim,,test,B,pc_monitor,sky_B_s06,skyrim_A_s03,day,straight,full,dialogue,
+friend/skyrim/3_dialogue (диалог)/IMG_3855.jpg,skyrim,,test,B,pc_monitor,sky_B_s06,skyrim_A_s03,day,oblique,full,dialogue,side angle
+friend/skyrim/3_dialogue (диалог)/IMG_3856.jpg,skyrim,,test,B,pc_monitor,sky_B_s06,skyrim_A_s03,day,straight,close,dialogue,
+friend/skyrim/3_dialogue (диалог)/IMG_3857.jpg,skyrim,,test,B,pc_monitor,sky_B_s06,skyrim_A_s03,lamp,straight,glare,dialogue,
+friend/skyrim/3_dialogue (диалог)/IMG_3858.jpg,skyrim,,test,B,pc_monitor,sky_B_s06,skyrim_A_s03,day,straight,full,dialogue,
+friend/skyrim/4_cutscene (катсцена)/IMG_3788.jpg,skyrim,,dev,B,pc_monitor,sky_B_s01,skyrim_A_s04,day,straight,full,cutscene,
+friend/skyrim/4_cutscene (катсцена)/IMG_3789.jpg,skyrim,,dev,B,pc_monitor,sky_B_s01,skyrim_A_s04,lamp,oblique,full,cutscene,side angle
+friend/skyrim/4_cutscene (катсцена)/IMG_3790.jpg,skyrim,,dev,B,pc_monitor,sky_B_s01,skyrim_A_s04,lamp,straight,close,cutscene,
+friend/skyrim/4_cutscene (катсцена)/IMG_3791.jpg,skyrim,,dev,B,pc_monitor,sky_B_s01,skyrim_A_s04,lamp,straight,glare,cutscene,
+friend/skyrim/4_cutscene (катсцена)/IMG_3792.jpg,skyrim,,dev,B,pc_monitor,sky_B_s01,skyrim_A_s04,dark,straight,full,cutscene,
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3803.jpg",skyrim,,dev,B,pc_monitor,sky_B_s04,skyrim_A_s05,lamp,straight,full,menu,
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3804.jpg",skyrim,,dev,B,pc_monitor,sky_B_s04,skyrim_A_s05,lamp,oblique,full,menu,side angle
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3805.jpg",skyrim,,dev,B,pc_monitor,sky_B_s04,skyrim_A_s05,lamp,straight,glare,menu,
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3806.jpg",skyrim,,dev,B,pc_monitor,sky_B_s04,skyrim_A_s05,lamp,straight,close,menu,
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3807.jpg",skyrim,,dev,B,pc_monitor,sky_B_s04,skyrim_A_s05,dark,straight,full,menu,
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3859.jpg",skyrim,,test,B,pc_monitor,sky_B_s07,skyrim_A_s05,day,straight,full,menu,curtains
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3860.jpg",skyrim,,test,B,pc_monitor,sky_B_s07,skyrim_A_s05,lamp,straight,glare,menu,
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3862.jpg",skyrim,,test,B,pc_monitor,sky_B_s07,skyrim_A_s05,day,oblique,full,menu,side angle
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3863.jpg",skyrim,,test,B,pc_monitor,sky_B_s07,skyrim_A_s05,day,straight,close,menu,
+"friend/skyrim/5_menu_map (меню, карта)/IMG_3865.jpg",skyrim,,test,B,pc_monitor,sky_B_s07,skyrim_A_s05,day,straight,full,menu,
+me/genshin_impact/1_exploration (исследование)/IMG_8391.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s01,gen_A_s01,day,straight,full,gameplay,
+me/genshin_impact/1_exploration (исследование)/IMG_8392.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s01,gen_A_s01,day,oblique,full,gameplay,
+me/genshin_impact/1_exploration (исследование)/IMG_8393.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s01,gen_A_s01,day,straight,close,gameplay,
+me/genshin_impact/1_exploration (исследование)/IMG_8394.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s01,gen_A_s01,day,oblique,full,gameplay,
+me/genshin_impact/1_exploration (исследование)/IMG_8395.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s01,gen_A_s01,day,straight,full,gameplay,
+me/genshin_impact/1_exploration (исследование)/IMG_8418.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s04,gen_A_s02,lamp,straight,full,gameplay,
+me/genshin_impact/1_exploration (исследование)/IMG_8419.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s04,gen_A_s02,lamp,oblique,full,gameplay,
+me/genshin_impact/1_exploration (исследование)/IMG_8420.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s04,gen_A_s02,lamp,straight,close,gameplay,
+me/genshin_impact/1_exploration (исследование)/IMG_8421.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s04,gen_A_s02,lamp,straight,glare,gameplay,
+me/genshin_impact/1_exploration (исследование)/IMG_8424.jpg,genshin_impact,,dev,A,pc_monitor,gen_A_s05,gen_A_s02,dark,straight,full,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8399.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s02,gen_A_s03,dark,straight,full,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8400.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s02,gen_A_s03,day,straight,full,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8401.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s02,gen_A_s03,day,straight,close,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8402.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s02,gen_A_s03,day,oblique,full,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8403.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s02,gen_A_s03,day,oblique,full,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8404.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s02,gen_A_s03,day,straight,glare,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8425.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s06,gen_A_s04,lamp,straight,full,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8426.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s06,gen_A_s04,lamp,oblique,full,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8427.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s06,gen_A_s04,lamp,straight,close,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8428.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s06,gen_A_s04,lamp,oblique,glare,gameplay,
+me/genshin_impact/2_combat (бой)/IMG_8429.jpg,genshin_impact,,test,A,pc_monitor,gen_A_s06,gen_A_s04,dark,oblique,full,gameplay,
+me/genshin_impact/3_dialogue (диалог)/IMG_8431.jpg,genshin_impact,,dev,A,macbook,gen_A_s07,gen_A_s05,dark,straight,full,dialogue,
+me/genshin_impact/3_dialogue (диалог)/IMG_8432.jpg,genshin_impact,,dev,A,macbook,gen_A_s07,gen_A_s05,dark,oblique,full,dialogue,
+me/genshin_impact/3_dialogue (диалог)/IMG_8433.jpg,genshin_impact,,dev,A,macbook,gen_A_s07,gen_A_s05,dark,straight,close,dialogue,
+me/genshin_impact/3_dialogue (диалог)/IMG_8434.jpg,genshin_impact,,dev,A,macbook,gen_A_s07,gen_A_s05,dark,straight,glare,dialogue,
+me/genshin_impact/3_dialogue (диалог)/IMG_8435.jpg,genshin_impact,,dev,A,macbook,gen_A_s07,gen_A_s05,dark,oblique,full,dialogue,
+me/genshin_impact/4_cutscene (катсцена)/IMG_8446.jpg,genshin_impact,,test,A,macbook,gen_A_s09,gen_A_s06,lamp,straight,full,cutscene,
+me/genshin_impact/4_cutscene (катсцена)/IMG_8448.jpg,genshin_impact,,test,A,macbook,gen_A_s09,gen_A_s06,dark,straight,close,cutscene,
+me/genshin_impact/4_cutscene (катсцена)/IMG_8449.jpg,genshin_impact,,test,A,macbook,gen_A_s09,gen_A_s06,lamp,straight,glare,cutscene,
+me/genshin_impact/4_cutscene (катсцена)/IMG_8452.jpg,genshin_impact,,test,A,macbook,gen_A_s10,gen_A_s06,lamp,straight,full,cutscene,
+me/genshin_impact/4_cutscene (катсцена)/IMG_8454.jpg,genshin_impact,,test,A,macbook,gen_A_s10,gen_A_s06,lamp,oblique,full,cutscene,
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8405.jpg",genshin_impact,,test,A,macbook,gen_A_s03,gen_A_s07,day,straight,glare,menu,
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8406.jpg",genshin_impact,,test,A,macbook,gen_A_s03,gen_A_s07,day,oblique,glare,menu,
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8407.jpg",genshin_impact,,test,A,macbook,gen_A_s03,gen_A_s07,day,straight,close,menu,
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8408.jpg",genshin_impact,,test,A,macbook,gen_A_s03,gen_A_s07,day,oblique,glare,menu,higher angle
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8409.jpg",genshin_impact,,test,A,macbook,gen_A_s03,gen_A_s07,dark,straight,close,menu,
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8437.jpg",genshin_impact,,test,A,macbook,gen_A_s08,gen_A_s08,dark,straight,full,menu,
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8438.jpg",genshin_impact,,test,A,macbook,gen_A_s08,gen_A_s08,dark,oblique,full,menu,
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8439.jpg",genshin_impact,,test,A,macbook,gen_A_s08,gen_A_s08,dark,straight,close,menu,
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8440.jpg",genshin_impact,,test,A,macbook,gen_A_s08,gen_A_s08,dark,straight,glare,menu,
+"me/genshin_impact/5_menu_map (меню, карта)/IMG_8441.jpg",genshin_impact,,test,A,macbook,gen_A_s08,gen_A_s08,dark,oblique,full,menu,side angle
+me/honkai_star_rail/1_exploration (исследование)/IMG_8554.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s03,hsr_A_s01,lamp,straight,full,gameplay,
+me/honkai_star_rail/1_exploration (исследование)/IMG_8555.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s03,hsr_A_s01,lamp,oblique,full,gameplay,
+me/honkai_star_rail/1_exploration (исследование)/IMG_8556.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s03,hsr_A_s01,lamp,straight,close,gameplay,
+me/honkai_star_rail/1_exploration (исследование)/IMG_8557.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s03,hsr_A_s01,lamp,straight,glare,gameplay,
+me/honkai_star_rail/1_exploration (исследование)/IMG_8558.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s03,hsr_A_s01,dark,straight,full,gameplay,
+me/honkai_star_rail/2_combat (бой)/IMG_8559.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s04,hsr_A_s02,lamp,straight,full,gameplay,
+me/honkai_star_rail/2_combat (бой)/IMG_8560.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s04,hsr_A_s02,lamp,oblique,full,gameplay,
+me/honkai_star_rail/2_combat (бой)/IMG_8561.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s04,hsr_A_s02,lamp,straight,close,gameplay,
+me/honkai_star_rail/2_combat (бой)/IMG_8562.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s04,hsr_A_s02,lamp,straight,glare,gameplay,
+me/honkai_star_rail/2_combat (бой)/IMG_8563.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s04,hsr_A_s02,dark,straight,full,gameplay,
+me/honkai_star_rail/3_dialogue (диалог)/IMG_8540.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s01,hsr_A_s03,dark,straight,full,dialogue,
+me/honkai_star_rail/3_dialogue (диалог)/IMG_8541.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s01,hsr_A_s03,dark,oblique,full,dialogue,
+me/honkai_star_rail/3_dialogue (диалог)/IMG_8542.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s01,hsr_A_s03,dark,straight,full,dialogue,further angle
+me/honkai_star_rail/3_dialogue (диалог)/IMG_8544.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s01,hsr_A_s03,dark,straight,glare,dialogue,
+me/honkai_star_rail/3_dialogue (диалог)/IMG_8546.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s01,hsr_A_s03,dark,straight,full,dialogue,
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8564.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s04,lamp,straight,full,cutscene,
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8565.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s04,lamp,oblique,full,cutscene,
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8566.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s04,lamp,straight,close,cutscene,
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8567.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s04,lamp,straight,glare,cutscene,
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8568.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s04,dark,straight,full,cutscene,
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8569.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s05,lamp,straight,full,cutscene,slight high angle
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8570.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s05,lamp,oblique,full,cutscene,
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8571.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s05,lamp,straight,close,cutscene,
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8572.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s05,lamp,straight,glare,cutscene,
+me/honkai_star_rail/4_cutscene (катсцена)/IMG_8573.jpg,honkai_star_rail,,dev,A,ipad,hsr_A_s05,hsr_A_s05,dark,straight,full,cutscene,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8548.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s02,hsr_A_s06,dark,straight,full,menu,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8549.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s02,hsr_A_s06,dark,oblique,full,menu,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8550.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s02,hsr_A_s06,dark,straight,close,menu,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8552.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s02,hsr_A_s06,dark,straight,glare,menu,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8553.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s02,hsr_A_s06,dark,straight,full,menu,
+me/onimusha_wots/1_exploration (исследование)/IMG_8332.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s03,onimusha_A_s01,day,straight,full,gameplay,
+me/onimusha_wots/1_exploration (исследование)/IMG_8333.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s03,onimusha_A_s01,day,oblique,full,gameplay,
+me/onimusha_wots/1_exploration (исследование)/IMG_8334.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s03,onimusha_A_s01,day,oblique,full,gameplay,side angle
+me/onimusha_wots/1_exploration (исследование)/IMG_8335.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s03,onimusha_A_s01,day,straight,full,gameplay,further angle
+me/onimusha_wots/1_exploration (исследование)/IMG_8336.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s03,onimusha_A_s01,day,straight,close,gameplay,
+me/onimusha_wots/1_exploration (исследование)/IMG_8337.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s03,onimusha_A_s01,day,oblique,full,gameplay,higher angle
+me/onimusha_wots/1_exploration (исследование)/IMG_8348.jpg,onimusha_wots,,test,A,macbook,oni_A_s06,onimusha_A_s02,day,straight,glare,gameplay,
+me/onimusha_wots/1_exploration (исследование)/IMG_8349.jpg,onimusha_wots,,test,A,macbook,oni_A_s06,onimusha_A_s02,day,straight,glare,gameplay,further angle
+me/onimusha_wots/1_exploration (исследование)/IMG_8350.jpg,onimusha_wots,,test,A,macbook,oni_A_s06,onimusha_A_s02,day,oblique,glare,gameplay,
+me/onimusha_wots/1_exploration (исследование)/IMG_8351.jpg,onimusha_wots,,test,A,macbook,oni_A_s06,onimusha_A_s02,day,oblique,glare,gameplay,side angle
+me/onimusha_wots/1_exploration (исследование)/IMG_8352.jpg,onimusha_wots,,test,A,macbook,oni_A_s06,onimusha_A_s02,day,straight,glare,gameplay,further angle
+me/onimusha_wots/2_combat (бой)/IMG_8467.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s08,onimusha_A_s03,dark,straight,full,gameplay,
+me/onimusha_wots/2_combat (бой)/IMG_8468.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s08,onimusha_A_s03,dark,oblique,full,gameplay,
+me/onimusha_wots/2_combat (бой)/IMG_8469.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s08,onimusha_A_s03,dark,straight,close,gameplay,
+me/onimusha_wots/2_combat (бой)/IMG_8472.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s08,onimusha_A_s03,dark,oblique,full,gameplay,side angle
+me/onimusha_wots/2_combat (бой)/IMG_8473.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s08,onimusha_A_s03,dark,straight,glare,gameplay,
+me/onimusha_wots/2_combat (бой)/IMG_8480.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s10,onimusha_A_s04,lamp,straight,full,gameplay,
+me/onimusha_wots/2_combat (бой)/IMG_8481.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s10,onimusha_A_s04,lamp,oblique,full,gameplay,
+me/onimusha_wots/2_combat (бой)/IMG_8482.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s10,onimusha_A_s04,lamp,straight,close,gameplay,
+me/onimusha_wots/2_combat (бой)/IMG_8484.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s10,onimusha_A_s04,lamp,straight,glare,gameplay,a bit blurred
+me/onimusha_wots/2_combat (бой)/IMG_8485.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s10,onimusha_A_s04,dark,straight,full,gameplay,
+me/onimusha_wots/3_dialogue (диалог)/IMG_8322.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s01,onimusha_A_s05,day,straight,full,dialogue,
+me/onimusha_wots/3_dialogue (диалог)/IMG_8323.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s01,onimusha_A_s05,day,oblique,full,dialogue,
+me/onimusha_wots/3_dialogue (диалог)/IMG_8324.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s01,onimusha_A_s05,day,straight,close,dialogue,
+me/onimusha_wots/3_dialogue (диалог)/IMG_8325.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s01,onimusha_A_s05,day,straight,full,dialogue,further angle
+me/onimusha_wots/3_dialogue (диалог)/IMG_8326.jpg,onimusha_wots,,test,A,pc_monitor,oni_A_s01,onimusha_A_s05,day,oblique,full,dialogue,higher angle
+me/onimusha_wots/3_dialogue (диалог)/IMG_8338.jpg,onimusha_wots,,test,A,macbook,oni_A_s04,onimusha_A_s05,day,straight,glare,dialogue,
+me/onimusha_wots/3_dialogue (диалог)/IMG_8339.jpg,onimusha_wots,,test,A,macbook,oni_A_s04,onimusha_A_s05,day,oblique,glare,dialogue,
+me/onimusha_wots/3_dialogue (диалог)/IMG_8340.jpg,onimusha_wots,,test,A,macbook,oni_A_s04,onimusha_A_s05,day,oblique,glare,dialogue,
+me/onimusha_wots/3_dialogue (диалог)/IMG_8341.jpg,onimusha_wots,,test,A,macbook,oni_A_s04,onimusha_A_s05,day,straight,glare,dialogue,close angle
+me/onimusha_wots/3_dialogue (диалог)/IMG_8342.jpg,onimusha_wots,,test,A,macbook,oni_A_s04,onimusha_A_s05,day,oblique,glare,dialogue,higher angle
+me/onimusha_wots/4_cutscene (катсцена)/IMG_8474.jpg,onimusha_wots,,test,A,macbook,oni_A_s09,onimusha_A_s06,dark,straight,full,cutscene,
+me/onimusha_wots/4_cutscene (катсцена)/IMG_8475.jpg,onimusha_wots,,test,A,macbook,oni_A_s09,onimusha_A_s06,dark,straight,full,cutscene,
+me/onimusha_wots/4_cutscene (катсцена)/IMG_8476.jpg,onimusha_wots,,test,A,macbook,oni_A_s09,onimusha_A_s06,dark,oblique,full,cutscene,
+me/onimusha_wots/4_cutscene (катсцена)/IMG_8477.jpg,onimusha_wots,,test,A,macbook,oni_A_s09,onimusha_A_s06,dark,straight,close,cutscene,
+me/onimusha_wots/4_cutscene (катсцена)/IMG_8478.jpg,onimusha_wots,,test,A,macbook,oni_A_s09,onimusha_A_s06,dark,straight,glare,cutscene,
+me/onimusha_wots/4_cutscene (катсцена)/IMG_8479.jpg,onimusha_wots,,test,A,macbook,oni_A_s09,onimusha_A_s06,dark,oblique,close,cutscene,side angle
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8327.jpg",onimusha_wots,,dev,A,pc_monitor,oni_A_s02,onimusha_A_s07,day,straight,full,menu,
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8328.jpg",onimusha_wots,,dev,A,pc_monitor,oni_A_s02,onimusha_A_s07,day,straight,close,menu,
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8329.jpg",onimusha_wots,,dev,A,pc_monitor,oni_A_s02,onimusha_A_s07,day,oblique,full,menu,
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8330.jpg",onimusha_wots,,dev,A,pc_monitor,oni_A_s02,onimusha_A_s07,day,oblique,full,menu,side angle
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8331.jpg",onimusha_wots,,dev,A,pc_monitor,oni_A_s02,onimusha_A_s07,day,straight,full,menu,further angle
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8343.jpg",onimusha_wots,,test,A,macbook,oni_A_s05,onimusha_A_s07,day,straight,glare,menu,
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8344.jpg",onimusha_wots,,test,A,macbook,oni_A_s05,onimusha_A_s07,day,straight,glare,menu,close angle
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8345.jpg",onimusha_wots,,test,A,macbook,oni_A_s05,onimusha_A_s07,day,oblique,glare,menu,
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8346.jpg",onimusha_wots,,test,A,macbook,oni_A_s05,onimusha_A_s07,day,straight,glare,menu,further angle
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8347.jpg",onimusha_wots,,test,A,macbook,oni_A_s05,onimusha_A_s07,day,oblique,glare,menu,higher angle
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8462.jpg",onimusha_wots,,dev,A,macbook,oni_A_s07,onimusha_A_s08,lamp,straight,full,menu,
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8463.jpg",onimusha_wots,,dev,A,macbook,oni_A_s07,onimusha_A_s08,lamp,straight,close,menu,
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8464.jpg",onimusha_wots,,dev,A,macbook,oni_A_s07,onimusha_A_s08,lamp,oblique,full,menu,
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8465.jpg",onimusha_wots,,dev,A,macbook,oni_A_s07,onimusha_A_s08,lamp,straight,glare,menu,
+"me/onimusha_wots/5_menu_map (меню, карта)/IMG_8466.jpg",onimusha_wots,,dev,A,macbook,oni_A_s07,onimusha_A_s08,dark,straight,full,menu,
+me/ood_other_games/silver_palace/IMG_8277.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s01,sp_A_s01,dark,oblique,full,gameplay,
+me/ood_other_games/silver_palace/IMG_8278.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s01,sp_A_s01,dark,straight,full,gameplay,
+me/ood_other_games/silver_palace/IMG_8279.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s01,sp_A_s01,dark,oblique,full,gameplay,side angle
+me/ood_other_games/silver_palace/IMG_8280.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s01,sp_A_s01,dark,straight,full,gameplay,further angle
+me/ood_other_games/silver_palace/IMG_8283.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s02,sp_A_s01,dark,straight,close,gameplay,
+me/ood_other_games/silver_palace/IMG_8284.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s02,sp_A_s01,lamp,oblique,close,gameplay,
+me/ood_other_games/silver_palace/IMG_8285.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s02,sp_A_s01,lamp,straight,full,gameplay,
+me/ood_other_games/silver_palace/IMG_8286.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s02,sp_A_s01,lamp,oblique,full,gameplay,side angle
+me/ood_other_games/silver_palace/IMG_8288.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s02,sp_A_s01,lamp,straight,full,gameplay,further angle
+me/ood_other_games/silver_palace/IMG_8289.jpg,ood,silver_palace,test,A,pc_monitor,silver_A_s02,sp_A_s01,lamp,straight,close,gameplay,
+me/persona5_royal/1_exploration (исследование)/IMG_8368.jpg,persona5_royal,,dev,A,pc_monitor,p5r_A_s01,p5r_A_s01,day,straight,full,gameplay,
+me/persona5_royal/1_exploration (исследование)/IMG_8369.jpg,persona5_royal,,dev,A,pc_monitor,p5r_A_s01,p5r_A_s01,day,oblique,full,gameplay,
+me/persona5_royal/1_exploration (исследование)/IMG_8370.jpg,persona5_royal,,dev,A,pc_monitor,p5r_A_s01,p5r_A_s01,day,straight,close,gameplay,
+me/persona5_royal/1_exploration (исследование)/IMG_8371.jpg,persona5_royal,,dev,A,pc_monitor,p5r_A_s01,p5r_A_s01,day,oblique,full,gameplay,side angle
+me/persona5_royal/1_exploration (исследование)/IMG_8388.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s04,p5r_A_s01,dark,straight,full,gameplay,
+me/persona5_royal/1_exploration (исследование)/IMG_8501.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s10,p5r_A_s02,lamp,straight,full,gameplay,
+me/persona5_royal/1_exploration (исследование)/IMG_8502.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s10,p5r_A_s02,lamp,straight,close,gameplay,
+me/persona5_royal/1_exploration (исследование)/IMG_8503.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s10,p5r_A_s02,lamp,oblique,full,gameplay,
+me/persona5_royal/1_exploration (исследование)/IMG_8504.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s10,p5r_A_s02,lamp,straight,full,gameplay,
+me/persona5_royal/1_exploration (исследование)/IMG_8505.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s10,p5r_A_s02,lamp,straight,glare,gameplay,
+me/persona5_royal/2_combat (бой)/IMG_8383.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s03,p5r_A_s03,day,straight,full,gameplay,
+me/persona5_royal/2_combat (бой)/IMG_8384.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s03,p5r_A_s03,day,straight,close,gameplay,
+me/persona5_royal/2_combat (бой)/IMG_8386.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s03,p5r_A_s03,day,oblique,full,gameplay,
+me/persona5_royal/2_combat (бой)/IMG_8387.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s03,p5r_A_s03,day,straight,full,gameplay,further angle
+me/persona5_royal/2_combat (бой)/IMG_8389.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s05,p5r_A_s03,dark,straight,full,gameplay,
+me/persona5_royal/2_combat (бой)/IMG_8507.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s11,p5r_A_s04,lamp,straight,full,gameplay,
+me/persona5_royal/2_combat (бой)/IMG_8508.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s11,p5r_A_s04,lamp,straight,close,gameplay,
+me/persona5_royal/2_combat (бой)/IMG_8509.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s11,p5r_A_s04,lamp,oblique,full,gameplay,
+me/persona5_royal/2_combat (бой)/IMG_8511.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s11,p5r_A_s04,lamp,straight,glare,gameplay,
+me/persona5_royal/2_combat (бой)/IMG_8512.jpg,persona5_royal,,test,A,pc_monitor,p5r_A_s11,p5r_A_s04,dark,straight,full,gameplay,
+me/persona5_royal/3_dialogue (диалог)/IMG_8486.jpg,persona5_royal,,test,A,macbook,p5r_A_s07,p5r_A_s05,dark,straight,full,dialogue,
+me/persona5_royal/3_dialogue (диалог)/IMG_8487.jpg,persona5_royal,,test,A,macbook,p5r_A_s07,p5r_A_s05,dark,oblique,full,dialogue,
+me/persona5_royal/3_dialogue (диалог)/IMG_8488.jpg,persona5_royal,,test,A,macbook,p5r_A_s07,p5r_A_s05,dark,straight,close,dialogue,
+me/persona5_royal/3_dialogue (диалог)/IMG_8489.jpg,persona5_royal,,test,A,macbook,p5r_A_s07,p5r_A_s05,dark,straight,glare,dialogue,
+me/persona5_royal/3_dialogue (диалог)/IMG_8490.jpg,persona5_royal,,test,A,macbook,p5r_A_s07,p5r_A_s05,dark,oblique,glare,dialogue,side angle
+me/persona5_royal/4_cutscene (катсцена)/IMG_8496.jpg,persona5_royal,,test,A,macbook,p5r_A_s09,p5r_A_s06,lamp,straight,full,cutscene,
+me/persona5_royal/4_cutscene (катсцена)/IMG_8497.jpg,persona5_royal,,test,A,macbook,p5r_A_s09,p5r_A_s06,lamp,oblique,full,cutscene,
+me/persona5_royal/4_cutscene (катсцена)/IMG_8498.jpg,persona5_royal,,test,A,macbook,p5r_A_s09,p5r_A_s06,lamp,straight,close,cutscene,
+me/persona5_royal/4_cutscene (катсцена)/IMG_8499.jpg,persona5_royal,,test,A,macbook,p5r_A_s09,p5r_A_s06,lamp,straight,glare,cutscene,
+me/persona5_royal/4_cutscene (катсцена)/IMG_8500.jpg,persona5_royal,,test,A,macbook,p5r_A_s09,p5r_A_s06,dark,straight,full,cutscene,
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8378.jpg",persona5_royal,,dev,A,macbook,p5r_A_s02,p5r_A_s07,day,straight,glare,menu,
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8379.jpg",persona5_royal,,dev,A,macbook,p5r_A_s02,p5r_A_s07,day,oblique,glare,menu,
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8380.jpg",persona5_royal,,dev,A,macbook,p5r_A_s02,p5r_A_s07,day,oblique,glare,menu,side angle
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8382.jpg",persona5_royal,,dev,A,macbook,p5r_A_s02,p5r_A_s07,day,oblique,glare,menu,higher angle
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8390.jpg",persona5_royal,,test,A,macbook,p5r_A_s06,p5r_A_s07,dark,straight,full,menu,slight glare
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8491.jpg",persona5_royal,,test,A,macbook,p5r_A_s08,p5r_A_s08,dark,straight,full,menu,
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8492.jpg",persona5_royal,,test,A,macbook,p5r_A_s08,p5r_A_s08,dark,straight,close,menu,
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8493.jpg",persona5_royal,,test,A,macbook,p5r_A_s08,p5r_A_s08,dark,oblique,full,menu,
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8494.jpg",persona5_royal,,test,A,macbook,p5r_A_s08,p5r_A_s08,dark,straight,glare,menu,
+"me/persona5_royal/5_menu_map (меню, карта)/IMG_8495.jpg",persona5_royal,,test,A,macbook,p5r_A_s08,p5r_A_s08,dark,oblique,full,menu,side angle
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8306.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s01,pbz_A_s01,day,straight,full,gameplay,
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8307.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s01,pbz_A_s01,day,oblique,full,gameplay,
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8308.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s01,pbz_A_s01,day,oblique,full,gameplay,side angle
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8309.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s01,pbz_A_s01,day,straight,close,gameplay,
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8310.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s01,pbz_A_s01,day,straight,full,gameplay,further angle
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8363.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s06,pbz_A_s02,day,straight,glare,gameplay,
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8364.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s06,pbz_A_s02,day,straight,glare,gameplay,close shot
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8365.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s06,pbz_A_s02,day,oblique,glare,gameplay,
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8366.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s06,pbz_A_s02,day,oblique,glare,gameplay,side angle
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8367.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s06,pbz_A_s02,day,oblique,glare,gameplay,higher angle
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8524.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s09,pbz_A_s03,lamp,straight,full,gameplay,
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8525.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s09,pbz_A_s03,lamp,oblique,full,gameplay,
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8526.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s09,pbz_A_s03,lamp,straight,close,gameplay,
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8528.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s09,pbz_A_s03,lamp,straight,glare,gameplay,
+me/phantom_blade_zero/1_exploration (исследование)/IMG_8529.jpg,phantom_blade_zero,,dev,A,pc_monitor,pbz_A_s09,pbz_A_s03,dark,straight,full,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8530.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s04,dark,straight,full,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8531.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s04,dark,oblique,full,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8532.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s04,dark,straight,close,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8533.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s04,dark,straight,glare,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8534.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s04,dark,straight,full,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8535.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s05,lamp,straight,full,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8536.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s05,lamp,oblique,full,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8537.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s05,lamp,straight,close,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8538.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s05,lamp,straight,glare,gameplay,
+me/phantom_blade_zero/2_combat (бой)/IMG_8539.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s10,pbz_A_s05,dark,straight,full,gameplay,
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8311.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s02,pbz_A_s06,day,straight,full,dialogue,
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8312.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s02,pbz_A_s06,day,oblique,full,dialogue,
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8313.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s02,pbz_A_s06,day,oblique,full,dialogue,side angle
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8314.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s02,pbz_A_s06,day,straight,full,dialogue,further angle
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8315.jpg,phantom_blade_zero,,test,A,pc_monitor,pbz_A_s02,pbz_A_s06,day,oblique,full,dialogue,slight side angle
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8353.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s04,pbz_A_s06,day,straight,glare,dialogue,
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8354.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s04,pbz_A_s06,day,oblique,glare,dialogue,
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8355.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s04,pbz_A_s06,day,straight,glare,dialogue,close shot
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8356.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s04,pbz_A_s06,day,straight,full,dialogue,further angle
+me/phantom_blade_zero/3_dialogue (диалог)/IMG_8362.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s04,pbz_A_s06,day,oblique,full,dialogue,higher angle
+me/phantom_blade_zero/4_cutscene (катсцена)/IMG_8513.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s07,pbz_A_s07,dark,straight,full,cutscene,
+me/phantom_blade_zero/4_cutscene (катсцена)/IMG_8514.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s07,pbz_A_s07,dark,oblique,full,cutscene,
+me/phantom_blade_zero/4_cutscene (катсцена)/IMG_8515.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s07,pbz_A_s07,dark,straight,close,cutscene,
+me/phantom_blade_zero/4_cutscene (катсцена)/IMG_8516.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s07,pbz_A_s07,dark,straight,glare,cutscene,
+me/phantom_blade_zero/4_cutscene (катсцена)/IMG_8517.jpg,phantom_blade_zero,,test,A,macbook,pbz_A_s07,pbz_A_s07,dark,straight,full,cutscene,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8316.jpg",phantom_blade_zero,,test,A,pc_monitor,pbz_A_s03,pbz_A_s08,day,straight,full,menu,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8317.jpg",phantom_blade_zero,,test,A,pc_monitor,pbz_A_s03,pbz_A_s08,day,oblique,full,menu,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8318.jpg",phantom_blade_zero,,test,A,pc_monitor,pbz_A_s03,pbz_A_s08,day,straight,close,menu,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8320.jpg",phantom_blade_zero,,test,A,pc_monitor,pbz_A_s03,pbz_A_s08,day,oblique,full,menu,side angle
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8321.jpg",phantom_blade_zero,,test,A,pc_monitor,pbz_A_s03,pbz_A_s08,day,oblique,full,menu,higher angle
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8357.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s05,pbz_A_s09,day,straight,glare,menu,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8358.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s05,pbz_A_s09,day,oblique,glare,menu,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8359.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s05,pbz_A_s09,day,straight,glare,menu,close shot
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8360.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s05,pbz_A_s09,day,straight,glare,menu,further angle
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8361.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s05,pbz_A_s09,day,straight,glare,menu,higher angle
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8518.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s08,pbz_A_s09,dark,straight,full,menu,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8520.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s08,pbz_A_s09,lamp,straight,close,menu,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8521.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s08,pbz_A_s09,lamp,oblique,full,menu,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8522.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s08,pbz_A_s09,lamp,straight,full,menu,
+"me/phantom_blade_zero/5_menu_map (меню, карта)/IMG_8523.jpg",phantom_blade_zero,,test,A,macbook,pbz_A_s08,pbz_A_s09,lamp,straight,glare,menu,
+me/honkai_star_rail/1_exploration (исследование)/IMG_8589.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s06,hsr_A_s08,day,straight,close,gameplay,
+me/honkai_star_rail/2_combat (бой)/IMG_8597.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s07,hsr_A_s09,dark,straight,full,gameplay,
+me/honkai_star_rail/1_exploration (исследование)/IMG_8587.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s06,hsr_A_s08,day,straight,full,gameplay,
+me/honkai_star_rail/1_exploration (исследование)/IMG_8590.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s06,hsr_A_s08,day,straight,glare,gameplay,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8598.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s08,hsr_A_s07,dark,straight,full,menu,
+me/honkai_star_rail/1_exploration (исследование)/IMG_8588.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s06,hsr_A_s08,day,oblique,full,gameplay,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8600.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s08,hsr_A_s07,day,oblique,full,menu,
+me/honkai_star_rail/2_combat (бой)/IMG_8596.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s07,hsr_A_s09,day,straight,glare,gameplay,
+me/honkai_star_rail/2_combat (бой)/IMG_8594.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s07,hsr_A_s09,day,straight,close,gameplay,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8599.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s08,hsr_A_s07,day,straight,full,menu,
+me/honkai_star_rail/2_combat (бой)/IMG_8592.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s07,hsr_A_s09,day,straight,full,gameplay,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8602.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s08,hsr_A_s07,day,straight,glare,menu,
+"me/honkai_star_rail/5_menu_map (меню, карта)/IMG_8601.jpg",honkai_star_rail,,test,A,ipad,hsr_A_s08,hsr_A_s07,day,straight,close,menu,
+me/honkai_star_rail/1_exploration (исследование)/IMG_8591.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s06,hsr_A_s08,dark,straight,full,gameplay,
+me/honkai_star_rail/2_combat (бой)/IMG_8593.jpg,honkai_star_rail,,test,A,ipad,hsr_A_s07,hsr_A_s09,day,oblique,full,gameplay,
+friend/ood_other_games/Warhammer rogue trader/IMG_3955.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s03,wrt_B_s02,dark,oblique,full,gameplay,slight side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3972.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s05,wrt_B_s05,day,straight,close,menu,
+friend/ood_other_games/Warhammer rogue trader/IMG_3950.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s02,wrt_B_s04,lamp,oblique,full,cutscene,slight side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3965.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s04,wrt_B_s03,day,oblique,full,dialogue,side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3967.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s04,wrt_B_s03,dark,straight,full,dialogue,
+friend/ood_other_games/Warhammer rogue trader/IMG_3959.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s03,wrt_B_s02,lamp,straight,glare,gameplay,slight side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3946.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s01,wrt_B_s01,lamp,oblique,full,gameplay,side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3948.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s01,wrt_B_s01,lamp,straight,close,gameplay,
+friend/ood_other_games/Warhammer rogue trader/IMG_3970.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s05,wrt_B_s05,day,oblique,full,menu,slight side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3969.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s05,wrt_B_s05,lamp,straight,glare,menu,
+friend/ood_other_games/Warhammer rogue trader/IMG_3963.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s04,wrt_B_s03,day,straight,glare,dialogue,
+friend/ood_other_games/Warhammer rogue trader/IMG_3957.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s03,wrt_B_s02,lamp,oblique,full,gameplay,side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3958.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s03,wrt_B_s02,lamp,straight,close,gameplay,
+friend/ood_other_games/Warhammer rogue trader/IMG_3971.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s05,wrt_B_s05,day,oblique,full,menu,side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3947.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s01,wrt_B_s01,lamp,straight,glare,gameplay,
+friend/ood_other_games/Warhammer rogue trader/IMG_3968.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s05,wrt_B_s05,dark,straight,full,menu,
+friend/ood_other_games/Warhammer rogue trader/IMG_3951.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s02,wrt_B_s04,lamp,oblique,full,cutscene,side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3953.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s02,wrt_B_s04,lamp,oblique,glare,cutscene,slight side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3952.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s02,wrt_B_s04,lamp,oblique,close,cutscene,
+friend/ood_other_games/Warhammer rogue trader/IMG_3954.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s02,wrt_B_s04,dark,oblique,full,cutscene,
+friend/ood_other_games/Warhammer rogue trader/IMG_3966.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s04,wrt_B_s03,day,straight,glare,dialogue,
+friend/ood_other_games/Warhammer rogue trader/IMG_3945.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s01,wrt_B_s01,lamp,straight,full,gameplay,
+friend/ood_other_games/Warhammer rogue trader/IMG_3949.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s01,wrt_B_s01,lamp,oblique,full,gameplay,side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3956.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s03,wrt_B_s02,lamp,oblique,full,gameplay,slight side angle
+friend/ood_other_games/Warhammer rogue trader/IMG_3964.jpg,ood,Warhammer rogue trader,test,B,pc_monitor,wrt_B_s04,wrt_B_s03,day,straight,close,dialogue,slight glare

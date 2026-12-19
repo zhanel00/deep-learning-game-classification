@@ -1,0 +1,112 @@
+{
+  "_comment": "Fandom-вики: class -> список {wiki, category, depth}. depth=1 значит взять ещё файлы из подкатегорий. Категории проверены через API 14.12.2026. mode=files (по умолчанию): файлы, лежащие в категории. mode=page_images: картинки, вставленные в статьи категории (на вики PBZ и Onimusha файлы не размечены категориями).",
+  "filters": {
+    "min_width": 1000,
+    "min_aspect": 1.6,
+    "max_aspect": 1.85,
+    "max_per_category": 400
+  },
+  "classes": {
+    "genshin_impact": [
+      {
+        "wiki": "genshin-impact",
+        "category": "Location Images",
+        "depth": 0
+      },
+      {
+        "wiki": "genshin-impact",
+        "category": "Domain Entrance Screenshots",
+        "depth": 0
+      },
+      {
+        "wiki": "genshin-impact",
+        "category": "Enemy Screenshots",
+        "depth": 0
+      },
+      {
+        "wiki": "genshin-impact",
+        "category": "Screenshots",
+        "depth": 0
+      }
+    ],
+    "honkai_star_rail": [
+      {
+        "wiki": "honkai-star-rail",
+        "category": "Location Context Images by Area",
+        "depth": 1
+      },
+      {
+        "wiki": "honkai-star-rail",
+        "category": "Screenshots",
+        "depth": 0
+      }
+    ],
+    "phantom_blade_zero": [
+      {
+        "wiki": "phantomblade",
+        "category": "Areas in Phantom Blade Zero",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "phantomblade",
+        "category": "Bosses in Phantom Blade Zero",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "phantomblade",
+        "category": "Chapters in Phantom Blade Zero",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "phantomblade",
+        "category": "Characters in Phantom Blade Zero",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "phantomblade",
+        "category": "Collection Tales in Phantom Blade Zero",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "phantomblade",
+        "category": "Enemies in Phantom Blade Zero",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "phantomblade",
+        "category": "Gameplay in Phantom Blade Zero",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "phantomblade",
+        "category": "Side Tales in Phantom Blade Zero",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "phantomblade",
+        "category": "Wulin Tales in Phantom Blade Zero",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "phantomblade",
+        "category": "Memory Flowers in Phantom Blade Zero",
+        "mode": "page_images"
+      }
+    ],
+    "onimusha_wots": [
+      {
+        "wiki": "onimusha",
+        "category": "Onimusha: Way of the Sword",
+        "mode": "page_images"
+      },
+      {
+        "wiki": "onimusha",
+        "category": "Onimusha: Way of the Sword characters",
+        "mode": "page_images"
+      }
+    ],
+    "_todo_other_classes": "Кандидаты, категории не проверены: megamitensei (Persona 5 R, Persona 3 Reload, Metaphor), baldursgate, elderscrolls (Skyrim/Oblivion).",
+    "pathfinder_wotr": [],
+    "_pathfinder_note": "pathfinder-wrath-of-the-righteous.fandom.com has only 143 files, 5 of them wide (German navigation tiles), checked 15.12. Not used. pathfinderkingmaker wiki is a different game: do not use for this class."
+  }
+}

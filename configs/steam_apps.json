@@ -1,0 +1,73 @@
+{
+  "_comment": "class_id -> Steam app ids. Fields starting with _ are notes, the script ignores them. App ids checked against store.steampowered.com/api/appdetails on 14.12.2026.",
+  "languages": [
+    "english",
+    "japanese",
+    "schinese",
+    "russian",
+    "german",
+    "french",
+    "koreana"
+  ],
+  "classes": {
+    "persona5_royal": {
+      "steam_apps": [
+        1687950
+      ]
+    },
+    "persona3_reload": {
+      "steam_apps": [
+        2161700
+      ]
+    },
+    "metaphor_refantazio": {
+      "steam_apps": [
+        2679460
+      ]
+    },
+    "genshin_impact": {
+      "steam_apps": [],
+      "_note": "NOT on Steam. Needs another source (official site / press kit / wiki)."
+    },
+    "honkai_star_rail": {
+      "steam_apps": [],
+      "_note": "NOT on Steam (Epic/own launcher). Needs another source."
+    },
+    "baldurs_gate_3": {
+      "steam_apps": [
+        1086940
+      ]
+    },
+    "pathfinder_wotr": {
+      "steam_apps": [
+        1184370
+      ],
+      "_note": "Pathfinder: Wrath of the Righteous - Enhanced Edition (replaced divinity_os2 on 15.12). Windows + Mac. 12 screenshots (7 languages), 3 trailers. NOT Pathfinder: Kingmaker (another game, same engine)."
+    },
+    "skyrim": {
+      "steam_apps": [
+        489830,
+        72850
+      ],
+      "_note": "CONFIRMED 14.12: vanilla, no mods. SE + 2011 original both kept (GUESS: which edition is not confirmed)."
+    },
+    "oblivion": {
+      "steam_apps": [
+        22330
+      ],
+      "_note": "CONFIRMED 14.12: friend plays the 2009 original (GOTY). Remastered 2623190 excluded."
+    },
+    "phantom_blade_zero": {
+      "steam_apps": [
+        4115450
+      ],
+      "_note": "Released 28.10.2026, Windows only. 9 screenshots, 4 trailers. Deluxe Upgrade DLC 5041150 adds only 1 new screenshot, not included."
+    },
+    "onimusha_wots": {
+      "steam_apps": [
+        2638890
+      ],
+      "_note": "Onimusha: Way of the Sword, released 03.09.2026, Windows only. 10 screenshots, 9 trailers. NOT Onimusha: Warlords (761600) / Onimusha 2 (3046600): different, older games."
+    }
+  }
+}

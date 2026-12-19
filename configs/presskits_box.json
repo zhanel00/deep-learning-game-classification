@@ -1,0 +1,24 @@
+{
+  "_comment": "HoYoverse media kits on Box (public links from gamespress.com press releases). Folders and excludes chosen by looking at thumbnails on 15.12.2026: keep in-game scenes and in-game UI, drop key art, logos, banners, collages, illustrations. EN only (CHT folders are the same pictures with Chinese text).",
+  "kits": [
+    {"name": "hsr_2.0", "class": "honkai_star_rail", "shared": "xc0jh4evm230md4ay2c2ctsp894mgm8o",
+     "folders": ["/Screenshot/EN"]},
+    {"name": "hsr_3.0", "class": "honkai_star_rail", "shared": "5jl56511f2q9bdmpoo01jqh7ezerfy51",
+     "folders": ["/Screenshot/EN"]},
+    {"name": "hsr_3.6", "class": "honkai_star_rail", "shared": "4r8dw36jm02ail9e82awzn2jn5flli4s",
+     "folders": ["/Visual Asset/EN"],
+     "exclude": ["/Visual Asset/EN/KV.jpg", "/Visual Asset/EN/20.jpg"]},
+    {"name": "hsr_4.4", "class": "honkai_star_rail", "shared": "lm1nq9c3od109wm31fpqnb37kwfa4kdf",
+     "folders": ["/Visual Asset/EN"],
+     "exclude": ["/Visual Asset/EN/EN_Main/3.png"]},
+    {"name": "hsr_4.5", "class": "honkai_star_rail", "shared": "61n3qpa5t60i6smrkc3gxxp1xc3uka3d",
+     "folders": ["/Visual Asset/EN"],
+     "exclude": ["/Visual Asset/EN/24.png", "/Visual Asset/EN/12.png"]},
+    {"name": "hsr_4.8", "class": "honkai_star_rail", "shared": "vfxpc9eec6lwwzeu1bbht04059p03hpz",
+     "folders": ["/Visual Asset/EN"]},
+    {"name": "genshin_5.0", "class": "genshin_impact", "shared": "12v6x8axpv6djzwnn982ur4vfa2t6nsj",
+     "folders": ["/Screenshots & Videos"],
+     "exclude": ["/Screenshots & Videos/Three Saurians in Version 5.0.jpg", "/Screenshots & Videos/Obtain Phlogiston.jpg"],
+     "skip_video_words": ["idle animation"]}
+  ]
+}

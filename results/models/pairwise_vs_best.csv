@@ -1,0 +1,10 @@
+best,other,dev_f1_diff,diff_ci_lo,diff_ci_hi,p_best_not_better,ci_overlap
+ConvNeXt-T,RegNetY-3.2GF,0.0455,0.0128,0.0935,0.0000,True
+ConvNeXt-T,ResNet-50,0.0477,0.0177,0.0723,0.0020,True
+ConvNeXt-T,DINOv2 ViT-S/14,0.0725,0.0340,0.1350,0.0000,True
+ConvNeXt-T,Swin-T,0.0748,0.0499,0.1086,0.0000,True
+ConvNeXt-T,EffNetV2-S,0.0904,0.0389,0.1601,0.0000,True
+ConvNeXt-T,ViT-B/16,0.1088,0.0743,0.1650,0.0000,True
+ConvNeXt-T,CLIP B/16 lin. probe,0.1471,0.0906,0.2217,0.0000,True
+ConvNeXt-T,"ResNet-18 scratch, 30 ep",0.3611,0.2812,0.4692,0.0000,False
+ConvNeXt-T,CLIP B/16 zero-shot,0.4812,0.3596,0.5976,0.0000,False

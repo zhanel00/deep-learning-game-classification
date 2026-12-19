@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dssc-game-cls"
+version = "1.0.0"
+description = "Which game is on the screen? Fine-tuned image classifiers, web screenshots -> phone photos"
+requires-python = ">=3.10"
+
+# The modules in src/ are installed in editable mode, so every script and the notebook can `import data, training, ...`
+# without changing sys.path:   python -m pip install -e repo --no-build-isolation --no-deps
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["paths", "data", "metrics", "networks", "training", "experiments", "screen_aug", "tracking",
+              "orient", "build_data", "corruptions", "demo_utils"]

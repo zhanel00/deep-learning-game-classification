@@ -1,0 +1,17 @@
+{
+  "_comment": "Какие источники целиком уходят в val. per_class переопределяет default. Пустой список = запасной случайный split по кластерам. ДОГАДКА: окончательный выбор после того, как станет ясно, сколько картинок даёт каждый источник. pathfinder_wotr: вики нет, train = скриншоты Steam + пресс-кит + YouTube, val = 3 трейлера Steam.",
+  "default_val_sources": [
+    "steam_trailer"
+  ],
+  "per_class": {
+    "genshin_impact": [
+      "presskit"
+    ],
+    "honkai_star_rail": [
+      "presskit"
+    ],
+    "pathfinder_wotr": [
+      "steam_trailer"
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which game is on the screen?</title>
+<style>
+  :root { --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --accent:#4f46e5; --bg:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --muted:#9198a1; --line:#3d444d; --accent:#818cf8; --bg:#0d1117; } }
+  body { font-family: system-ui, sans-serif; color:var(--fg); background:var(--bg); max-width:960px; margin:0 auto; padding:24px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  p.sub { color:var(--muted); margin:0 0 20px; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap:20px; }
+  @media (max-width:720px) { .grid { grid-template-columns: 1fr; } }
+  .box { border:1px solid var(--line); border-radius:10px; padding:16px; }
+  #drop { min-height:260px; display:flex; align-items:center; justify-content:center; text-align:center; cursor:pointer; color:var(--muted); }
+  #drop.over { border-color:var(--accent); }
+  #preview { max-width:100%; max-height:360px; border-radius:6px; display:none; }
+  .row { margin:10px 0; }
+  .bar { height:8px; background:var(--line); border-radius:4px; overflow:hidden; margin-top:4px; }
+  .bar > div { height:100%; background:var(--accent); }
+  #verdict { font-size:1.25rem; font-weight:600; margin-bottom:12px; }
+  .ex { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+  .ex img { width:120px; height:68px; object-fit:cover; border-radius:6px; cursor:pointer; border:1px solid var(--line); }
+  small, .note { color:var(--muted); }
+</style>
+</head>
+<body>
+<h1>Which game is on the screen?</h1>
+<p class="sub">ConvNeXt-T trained on web screenshots of 11 games (DSSC5113 course project).
+The model runs in your browser; the photo is not uploaded anywhere.</p>
+
+<div class="grid">
+  <div>
+    <div id="drop" class="box">Drop a photo or screenshot here, or click to choose a file
+      <input id="file" type="file" accept="image/*" hidden></div>
+    <img id="preview" alt="your image">
+    <div class="note" style="margin-top:8px">Examples (own Baldur's Gate 3 screenshots):</div>
+    <div class="ex" id="examples"></div>
+  </div>
+  <div class="box">
+    <div id="verdict">Loading the model (about 110 MB, once)…</div>
+    <div id="top"></div>
+    <p class="note" id="games"></p>
+  </div>
+</div>
+
+<p class="note">Preprocessing as in the project: EXIF rotation, grey bottom-right corner, resize 256, centre crop 224,
+ImageNet normalisation; probabilities with temperature <span id="T"></span>. Below the threshold τ = <span id="tau"></span>
+the demo says "not sure". Upload upright photos (the project's OCR auto-rotation is not part of the demo).
+Model card: <a href="https://huggingface.co/Zhanel00/dssc5113-game-cls">Zhanel00/dssc5113-game-cls</a>.</p>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+<script>
+const MODEL_URL = "https://huggingface.co/Zhanel00/dssc5113-game-cls/resolve/main/model.onnx";
+const MEAN = [0.485, 0.456, 0.406], STD = [0.229, 0.224, 0.225];
+const MASK_X0 = 0.84, MASK_Y0 = 0.88, MASK_COLOR = "rgb(124,116,104)";
+const EXAMPLES = ["examples/bg3_1.jpg", "examples/bg3_2.jpg", "examples/bg3_3.jpg"];
+let session, CFG;
+const $ = id => document.getElementById(id);
+
+function preprocess(bitmap) {
+  const w = bitmap.width, h = bitmap.height;
+  const full = new OffscreenCanvas(w, h), fc = full.getContext("2d");
+  fc.drawImage(bitmap, 0, 0);
+  fc.fillStyle = MASK_COLOR;
+  fc.fillRect(Math.floor(MASK_X0 * w), Math.floor(MASK_Y0 * h), w, h);
+  // torchvision Resize(256): short side -> 256, then CenterCrop(224)
+  const s = 256 / Math.min(w, h);
+  const rw = w <= h ? 256 : Math.floor(w * s), rh = h <= w ? 256 : Math.floor(h * s);
+  const small = new OffscreenCanvas(rw, rh), sc = small.getContext("2d");
+  sc.imageSmoothingEnabled = true; sc.imageSmoothingQuality = "high";
+  sc.drawImage(full, 0, 0, rw, rh);
+  const left = Math.round((rw - 224) / 2), top = Math.round((rh - 224) / 2);
+  const px = sc.getImageData(left, top, 224, 224).data;
+  const x = new Float32Array(3 * 224 * 224);
+  for (let i = 0; i < 224 * 224; i++)
+    for (let c = 0; c < 3; c++) x[c * 224 * 224 + i] = (px[4 * i + c] / 255 - MEAN[c]) / STD[c];
+  return new ort.Tensor("float32", x, [1, 3, 224, 224]);
+}
+
+async function classify(blob) {
+  $("preview").src = URL.createObjectURL(blob); $("preview").style.display = "block"; $("drop").style.minHeight = "60px";
+  if (!session) return;
+  const bitmap = await createImageBitmap(blob, { imageOrientation: "from-image" });
+  const out = await session.run({ input: preprocess(bitmap) });
+  const z = Array.from(out.logits.data).map(v => v / CFG.temperature);
+  const m = Math.max(...z), e = z.map(v => Math.exp(v - m)), sum = e.reduce((a, b) => a + b, 0);
+  const p = e.map(v => v / sum);
+  const order = p.map((v, i) => i).sort((a, b) => p[b] - p[a]).slice(0, 3);
+  const name = i => CFG.display_names[CFG.classes[i]];
+  const best = p[order[0]];
+  $("verdict").textContent = best >= CFG.tau ? `${name(order[0])} (confidence ${best.toFixed(2)})`
+    : `Not sure (confidence ${best.toFixed(2)} < ${CFG.tau}): maybe another game, or try a straighter, closer photo.`;
+  $("top").innerHTML = order.map(i => `<div class="row">${name(i)} <small>${(100 * p[i]).toFixed(1)} %</small>
+    <div class="bar"><div style="width:${(100 * p[i]).toFixed(1)}%"></div></div></div>`).join("");
+}
+
+(async () => {
+  CFG = await (await fetch("config.json")).json();
+  $("T").textContent = CFG.temperature; $("tau").textContent = CFG.tau;
+  $("games").textContent = "Games: " + CFG.classes.map(c => CFG.display_names[c]).join(", ") + ".";
+  for (const src of EXAMPLES) {
+    const im = document.createElement("img"); im.src = src; im.alt = "example";
+    im.onclick = async () => classify(await (await fetch(src)).blob());
+    $("examples").appendChild(im);
+  }
+  ort.env.wasm.numThreads = navigator.hardwareConcurrency ? Math.min(4, navigator.hardwareConcurrency) : 1;
+  session = await ort.InferenceSession.create(MODEL_URL, { executionProviders: ["wasm"] });
+  $("verdict").textContent = "Ready: choose a photo or click an example.";
+})().catch(err => { $("verdict").textContent = "Could not load the model: " + err; });
+
+const drop = $("drop"), file = $("file");
+drop.onclick = () => file.click();
+file.onchange = () => file.files[0] && classify(file.files[0]);
+drop.ondragover = e => { e.preventDefault(); drop.classList.add("over"); };
+drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove("over"); e.dataTransfer.files[0] && classify(e.dataTransfer.files[0]); };
+</script>
+</body>
+</html>

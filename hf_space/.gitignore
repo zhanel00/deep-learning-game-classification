@@ -1,0 +1,4 @@
+model.pt
+static/model.onnx
+__pycache__/
+.gradio/
