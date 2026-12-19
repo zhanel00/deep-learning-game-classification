@@ -76,7 +76,7 @@ def main():
         probs.append(p)
         del model
     np.savez_compressed(OUT_PRIVATE / "test_preds.npz", classes=np.array(classes), prob=np.stack(probs),
-                        file=np.array([r["file"] for r in rows]), cls=np.array([r["class"] for r in rows]))
+                        files=np.array([r["file"] for r in rows]), cls=np.array([r["class"] for r in rows]))
 
     # 1. macro-F1 / accuracy: mean +- std over seeds, group bootstrap CI (capture bursts within each class)
     def f1_acc(mask):
