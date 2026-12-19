@@ -1,0 +1,12 @@
+class,n_test,recall_all,recall_clean
+baldurs_gate_3,26,0.923,0.875
+genshin_impact,35,0.724,0.688
+honkai_star_rail,30,0.444,0.444
+metaphor_refantazio,15,0.689,0.689
+oblivion,18,0.815,0.804
+onimusha_wots,42,0.81,0.793
+pathfinder_wotr,43,0.977,0.971
+persona3_reload,15,0.533,0.533
+persona5_royal,32,0.875,0.867
+phantom_blade_zero,45,0.4,0.4
+skyrim,25,0.627,0.717
