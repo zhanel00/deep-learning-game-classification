@@ -26,7 +26,7 @@ Most of the method is about narrowing that gap without ever training on phone ph
 * Web split (`scripts/1_data/make_pilot_split.py`, rule in `configs/split.json`): the split is by **groups**, never by single images.
   A group is one video, or one 15-minute chunk of a long video. This keeps consecutive frames of one video from landing in both train and val.
   All images were cached at 448 px on the short side (`make_cache.py`). Near-duplicates were **not** removed by perceptual hash in this split.
-  `dedup_and_split.py` (pHash, union-find clusters, see `docs/TRAIN_DATA.md`) is the planned final split, to be run after the test set is frozen.
+  `dedup_and_split.py` (pHash, union-find clusters) is the planned final split, to be run after the test set is frozen.
   Group splitting removes the main leak (neighbouring video frames), but the same screenshot published on two sites could still sit in both train and val, so val may be slightly optimistic.
 * Phone photos: `make_provenance.py` writes the SHA-256, device and photographer of each photo. `make_tracker_labels.py` records
   the scene, light, angle and screen of each photo. `select_phone_dev.py` draws the dev set by whole **scenes** (a burst of

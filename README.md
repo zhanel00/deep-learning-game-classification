@@ -7,7 +7,7 @@ of monitors, TVs and a Steam Deck taken with phones. The difference between the 
 Final model: **ConvNeXt-Tiny** (ImageNet-pretrained, torchvision), fine-tuned for 10 epochs at 224 px with screen-photo augmentations.
 On the phone dev set its macro-F1 is 0.763 (95% CI 0.652–0.870), against 0.883 on web validation.
 The whole experiment, from the data to the (locked) test, is in [notebooks/experiment_demo.ipynb](notebooks/experiment_demo.ipynb).
-Details: [docs/METHODS.md](docs/METHODS.md) (what and why) and [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) (all numbers); which script to run when: [docs/SCRIPTS.md](docs/SCRIPTS.md).
+Details: [docs/METHODS.md](docs/METHODS.md) (what and why) and [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) (all numbers); how to retrain and use the weights: [docs/TRAINING.md](docs/TRAINING.md).
 
 ## Folder layout
 
@@ -36,7 +36,7 @@ C:\dssc\
 │   ├── configs\           data-collection sources and the split rule
 │   ├── results\           aggregate tables and plots (no photos, no file names)
 │   ├── tools\             .bat files: Trackio, Jupyter, pause / resume the training queues
-│   └── docs\              METHODS, EXPERIMENTS, DATA_PRIVACY, TRAIN_DATA, WALKTHROUGH
+│   └── docs\              METHODS, EXPERIMENTS, TRAINING, DATA_PRIVACY, TEST_PROTOCOL, POSTHOC_HSR_PROTOCOL
 ├── data\                  NOT in git: train_data (web images), phone_redacted, phone_work (tables)
 ├── runs\                  NOT in git: one folder per training run (model.pt, preds.npz, metrics.json)
 ├── outputs\               NOT in git: full analysis outputs (some show phone photos)
@@ -76,4 +76,4 @@ Online demo (inference in the browser): https://huggingface.co/spaces/Zhanel00/d
 * No phone photo, test file list or GPS value is logged, uploaded or committed. Trackio is local.
 
 ## Credits
-Some Baldur's Gate 3 map images are from bg3.wiki (https://bg3.wiki), CC BY-NC-SA 4.0; game content © Larian Studios. YouTube frames are used for research only (see docs/TRAIN_DATA.md).
+Some Baldur's Gate 3 map images are from bg3.wiki (https://bg3.wiki), CC BY-NC-SA 4.0; game content © Larian Studios. Training images come from Steam (screenshots, trailers), Fandom wikis, official press kits and YouTube gameplay videos (the channel of every video is kept in the manifest). YouTube's Terms of Service do not allow downloading: the frames are used only for this non-commercial course project, are not redistributed, and the source can be left out (`source=youtube`).
