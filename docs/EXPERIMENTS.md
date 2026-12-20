@@ -1,6 +1,11 @@
 # Experiments and results
 
-All numbers come from phone **dev** (112 photos: 104 of the 11 games + 8 OOD) and web **val** (2 293). The phone **test** set (387) is still locked.
+All numbers come from phone **dev** (112 photos: 104 of the 11 games + 8 OOD) and web **val** (2 293).
+
+Sections 1–4 and 6 describe the model comparison and tuning on split v2. After them, 19 BG3 map screenshots were added to
+train (split v3, 7 168 images), which raised dev F1 of the same ConvNeXt-T setup from 0.763 to 0.773; this **v3** model is
+the final one. Its test result (evaluated once at tag `test-set-v1`): macro-F1 0.710 on the 326 photos of the 11 games
+(`results/test/`). Section 5 gives the numbers of v3. Post-hoc test runs are in `docs/POSTHOC_*_PROTOCOL.md`.
 Each number is a mean over 3 seeds unless noted. CIs are 95 % group-bootstrap CIs (2 000 resamples of whole scenes), see METHODS §6.
 Every dev photo is upright (automatic orientation, METHODS §3). Pre-rotation numbers are kept in `outputs/*/prerot_20261218/`.
 
@@ -87,15 +92,24 @@ gives ECE 0.162. Overconfidence under domain shift is not a global temperature p
 
 ## 5. Selective prediction (abstain below confidence τ)
 
-τ = 0.833 is the lowest threshold with ≥ 90 % selective accuracy on dev.
+τ is the lowest confidence threshold (after T) with ≥ 90 % selective accuracy on phone dev, OOD photos included.
+For the **final model v3** (`nb_20261219_1929_v3_convnext_tiny_lr0.0001_s0`, T = 1.268) this is **τ = 0.764**, the value
+frozen for the test (`docs/TEST_PROTOCOL.md`). Seed 0:
 
 | | n | accuracy (no abstain) | coverage at τ | selective accuracy | AURC |
 |---|---|---|---|---|---|
-| web val | 2 293 | 0.891 | 0.788 | 0.976 | 0.015 |
-| phone dev, 11 games | 104 | 0.798 | 0.529 | 0.927 | 0.073 |
-| phone dev, incl. OOD | 112 | 0.741 | 0.500 | 0.911 | 0.102 |
+| web val | 2 293 | 0.893 | 0.828 | 0.966 | 0.016 |
+| phone dev, 11 games | 104 | 0.760 | 0.673 | 0.914 | 0.072 |
+| phone dev, incl. OOD | 112 | 0.705 | 0.634 | 0.901 | 0.092 |
+| **phone test, 11 games** | 326 | | 0.583 | **0.926** | 0.083 |
+| phone test, incl. OOD | 387 | | 0.525 | 0.867 | 0.148 |
 
-At τ the model answers about half of the phone photos, and is right on 93 % of those. Only 1 of the 8 OOD photos passes the threshold.
+On dev only 1 of the 8 OOD photos passes τ. On test 13 of the 61 unseen-game photos pass (21 %; 19 % over 3 seeds), mostly
+as the most similar known game (Rogue Trader → Pathfinder / BG3, Silver Palace and AC Odyssey → Onimusha); OOD AUROC 0.73.
+Details: notebook section 11.2.
+
+Earlier, for the comparison model of sections 1–4 (`cmp_convnext_tiny_lr0.0001_s0`, split v2, T = 1.27), the same rule gave
+τ = 0.833: coverage 0.529 and selective accuracy 0.927 on the 104 dev photos of the 11 games.
 
 ## 6. Failure analysis (dev errors of ConvNeXt-T seed 0)
 

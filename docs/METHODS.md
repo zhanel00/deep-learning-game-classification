@@ -17,9 +17,9 @@ Most of the method is about narrowing that gap without ever training on phone ph
 
 | Set | What | Size | Used for |
 |---|---|---|---|
-| web train | Steam screenshots, fandom wikis, press kits, YouTube frames | 7 149 | training |
+| web train | Steam screenshots, fandom wikis, press kits, YouTube frames, own BG3 map screenshots | 7 168 | training (split v3; 7 149 in split v2 before the 19 BG3 maps) |
 | web val | Steam trailers (presskit for Genshin / HSR) | 2 293 | early checks, temperature fitting, val-F1 |
-| web gap | video chunks next to a val chunk | 1 670 | **not used**: stops near-duplicate frames leaking from train to val |
+| web gap | video chunks next to a val chunk | 1 670 | buffer: excluded from both train and val, so neighbouring video frames cannot leak from train to val |
 | phone dev | 104 photos of the 11 games + 8 OOD photos | 112 | model choice, tuning, all analysis |
 | phone test | the rest of the phone photos | 387 | **locked**: opened once, after git tag `test-set-v1` |
 
@@ -28,6 +28,9 @@ Most of the method is about narrowing that gap without ever training on phone ph
   All images were cached at 448 px on the short side (`make_cache.py`). Near-duplicates were **not** removed by perceptual hash in this split.
   `dedup_and_split.py` (pHash, union-find clusters) is the planned final split, to be run after the test set is frozen.
   Group splitting removes the main leak (neighbouring video frames), but the same screenshot published on two sites could still sit in both train and val, so val may be slightly optimistic.
+  Checked afterwards (`notebooks/check_phash_train_val.ipynb`): 32 of 2 293 val images (1.4 %) have a train image within
+  pHash distance 8, mostly the same Steam store screenshot in two languages; without them web val F1 of v3 is 0.880 instead
+  of 0.882 and T is 1.243 instead of 1.239, so the effect is negligible.
 * Phone photos: `make_provenance.py` writes the SHA-256, device and photographer of each photo. `make_tracker_labels.py` records
   the scene, light, angle and screen of each photo. `select_phone_dev.py` draws the dev set by whole **scenes** (a burst of
   photos of one screen), stratified by class. Photos of one scene are never split between dev and test.

@@ -5,7 +5,7 @@ The model is trained **only on web screenshots** (Steam, wikis, press kits, YouT
 of monitors, TVs and a Steam Deck taken with phones. The difference between the two domains is the main problem of the project.
 
 Final model: **ConvNeXt-Tiny** (ImageNet-pretrained, torchvision), fine-tuned for 10 epochs at 224 px with screen-photo augmentations.
-On the phone dev set its macro-F1 is 0.763 (95% CI 0.652–0.870), against 0.883 on web validation.
+Its macro-F1 is 0.882 on web validation, 0.773 on the phone dev set and **0.710** (95% CI 0.624–0.778) on the phone test set, evaluated once.
 The whole experiment, from the data to the (locked) test, is in [notebooks/experiment_demo.ipynb](notebooks/experiment_demo.ipynb).
 Details: [docs/METHODS.md](docs/METHODS.md) (what and why) and [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) (all numbers); how to retrain and use the weights: [docs/TRAINING.md](docs/TRAINING.md).
 
