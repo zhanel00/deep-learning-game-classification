@@ -41,6 +41,9 @@ class TrainConfig:
     balanced: bool = False           # balanced sampler instead of class weights in the loss (tuning variant)
     llrd: float | None = None        # layer-wise lr decay, ConvNeXt only (tuning variant)
     head_lr_mult: float = 1.0        # lr of the new head = lr * this (10 for the transformers)
+    hard_mining: bool = False        # loss-weighted sampler (post-hoc HSR experiment, docs/POSTHOC_HSR_PROTOCOL.md)
+    save_sample_loss: bool = False   # save runs/<run>/per_sample_loss.npy: (epochs x N) loss of each image in the training pass
+    hard_max: float = 3.0            # sample weight = 1 + clip(loss / mean loss, 0, hard_max): at most 4x more often
     split_file: str = str(WEB_SPLIT)
     out: str | None = None           # default: runs/cmp_<model>_lr<lr>_s<seed>
     group: str = "pretrained"        # Trackio group (how runs are grouped on the dashboard)
@@ -50,6 +53,20 @@ class TrainConfig:
 
     def run_dir(self):
         return Path(self.out) if self.out else RUNS / f"cmp_{self.model}_lr{self.lr:g}_s{self.seed}"
+
+
+class IndexedDataset(torch.utils.data.Dataset):
+    """(x, y, i): the index lets the hard-mining loop store the loss of every training image."""
+
+    def __init__(self, ds):
+        self.ds = ds
+
+    def __len__(self):
+        return len(self.ds)
+
+    def __getitem__(self, i):
+        x, y = self.ds[i]
+        return x, y, i
 
 
 def class_weights(rows, classes):
@@ -97,12 +114,23 @@ def train_model(cfg: TrainConfig, on_epoch=None):
     weights, counts = class_weights(train_rows, classes)
     loader_kw = dict(num_workers=cfg.workers, pin_memory=True, persistent_workers=cfg.workers > 0)
     train_ds = ScreenshotDataset(train_rows, c2i, screen_train_tf(cfg.img_size, extra=cfg.extra_aug))
-    if cfg.balanced:                                                  # every class drawn equally often
+    track = cfg.hard_mining or cfg.save_sample_loss
+    sample_loss = torch.full((len(train_rows),), float("nan"))
+    loss_per_epoch = []
+    if cfg.hard_mining:
+        # epoch 1: uniform (with replacement); later epochs: weight from the loss of the previous time an image was seen
+        assert not cfg.balanced
+        sampler = WeightedRandomSampler(torch.ones(len(train_rows), dtype=torch.double), num_samples=len(train_rows),
+                                        replacement=True, generator=gen)
+        train_dl = DataLoader(IndexedDataset(train_ds), batch_size=cfg.batch, sampler=sampler, drop_last=True,
+                              **loader_kw)
+    elif cfg.balanced:                                                  # every class drawn equally often
         w = [float(1.0 / counts[c2i[r["class"]]]) for r in train_rows]
         sampler = WeightedRandomSampler(w, num_samples=len(train_rows), replacement=True, generator=gen)
         train_dl = DataLoader(train_ds, batch_size=cfg.batch, sampler=sampler, drop_last=True, **loader_kw)
     else:
-        train_dl = DataLoader(train_ds, batch_size=cfg.batch, shuffle=True, generator=gen, drop_last=True, **loader_kw)
+        train_dl = DataLoader(IndexedDataset(train_ds) if track else train_ds, batch_size=cfg.batch, shuffle=True,
+                              generator=gen, drop_last=True, **loader_kw)
     val_tf = eval_transform(cfg.img_size)
     val_dl = DataLoader(ScreenshotDataset(val_rows, c2i, val_tf), batch_size=128, shuffle=False, **loader_kw)
     y_val = np.array([c2i[r["class"]] for r in val_rows])
@@ -131,10 +159,16 @@ def train_model(cfg: TrainConfig, on_epoch=None):
     for epoch in range(1, cfg.epochs + 1):
         model.train()
         t0, loss_sum, n_seen = time.time(), 0.0, 0
-        for x, y in train_dl:
-            x, y = x.cuda(non_blocking=True), y.cuda(non_blocking=True)
+        epoch_loss = torch.full((len(train_rows),), float("nan"))
+        for batch in train_dl:
+            x, y = batch[0].cuda(non_blocking=True), batch[1].cuda(non_blocking=True)
             with torch.autocast("cuda", dtype=torch.bfloat16):
-                loss = loss_fn(model(x), y)
+                logits = model(x)
+                loss = loss_fn(logits, y)
+            if track:
+                l_i = nn.functional.cross_entropy(logits.detach().float(), y, reduction="none").cpu()
+                sample_loss[batch[2]] = l_i
+                epoch_loss[batch[2]] = l_i
             opt.zero_grad(set_to_none=True)
             loss.backward()
             opt.step()
@@ -145,6 +179,14 @@ def train_model(cfg: TrainConfig, on_epoch=None):
             if step % cfg.log_every == 0:
                 tracker.log({"train/loss_step": loss.item(), "train/lr": sched.get_last_lr()[0]}, step=step)
         train_seconds = time.time() - t0
+        if track:
+            # loss of each image in this epoch (augmented, train mode); NaN = not drawn in this epoch.
+            # (the hard-mining weights use the last loss seen, also from earlier epochs)
+            loss_per_epoch.append(epoch_loss.numpy())
+        if cfg.hard_mining:
+            seen = ~torch.isnan(sample_loss)
+            rel = torch.where(seen, sample_loss / sample_loss[seen].mean(), torch.ones_like(sample_loss))
+            sampler.weights.copy_((1 + rel.clamp(0, cfg.hard_max)).double())
 
         val_pred = networks.predict(model, val_dl).argmax(1)
         val_f1, val_recall = macro_f1(y_val, val_pred, len(classes))
@@ -165,6 +207,8 @@ def train_model(cfg: TrainConfig, on_epoch=None):
 
     # ---- save weights, history and the predictions every analysis reads
     torch.save(model.state_dict(), out / "model.pt")
+    if cfg.save_sample_loss:
+        np.save(out / "per_sample_loss.npy", np.stack(loss_per_epoch).astype(np.float32))
     dev = dev_rows()
     val_prob = networks.predict(model, val_dl)
     dev_prob = networks.predict(model, PhoneDevDataset(dev, val_tf), batch_size=64, workers=4)
