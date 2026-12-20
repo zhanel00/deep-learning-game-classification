@@ -1,0 +1,5 @@
+variant,test_all_f1,std,test_clean_f1,std_clean,d_all_vs_v3,d_clean_vs_v3
+a: v3 (official),0.7104,0.0102,0.7025,0.0106,0.0,0.0
+b: HSR cleaned,0.683,0.0092,0.6735,0.0097,-0.0274,-0.0289
+bl: cleaned + loss>1 removed,0.6789,0.0095,0.6722,0.0082,-0.0315,-0.0303
+c: cleaned + hard mining,0.7064,0.012,0.7003,0.015,-0.004,-0.0022
