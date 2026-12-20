@@ -1,0 +1,5 @@
+{
+  "rule": "dev macro-F1 >= +0.01 and val drop <= 0.005 vs v3 (mean of 3 seeds)",
+  "passes": [],
+  "official_model": "v3 (unchanged, docs/POSTHOC_HSR_PROTOCOL.md)"
+}
